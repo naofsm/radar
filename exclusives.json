@@ -1,57 +1,24 @@
 [
   {
-    "title": "DeepImage Teases HORIZON Medium Format Lens for December 31 Launch",
-    "summary": "Chinese optical brand DeepImage has teased its upcoming HORIZON medium format lens tailored for Fujifilm GFX mounts, set to release on December 31. The lightweight lens features a full-frame equivalent 45mm focal length, an F2.0 maximum aperture, and a silent STM autofocus motor housed in an all-metal body.",
-    "category": "Other",
-    "search_query_en": "DeepImage HORIZON medium format lens 45mm F2.0",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/044/807.htm",
-    "western_mentions": 0,
-    "verified_at": "11:16 UTC",
-    "verified_at_iso": "2026-12-20T11:16:32.633406+00:00"
-  },
-  {
-    "title": "China Mobile Launches 6G Industrial Field Trials in Wuhan to Cut Robotic Cords",
-    "summary": "China Mobile has partnered with manufacturers in Wuhan to initiate 6G industrial field trials, aiming to eliminate wired connections for factory robotic arms. The trials leverage edge computing at base stations to achieve ultra-reliable, low-latency wireless manufacturing.",
-    "category": "Telecom",
-    "search_query_en": "China Mobile 6G Wuhan industrial trial",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/044/806.htm",
-    "western_mentions": 0,
-    "verified_at": "11:16 UTC",
-    "verified_at_iso": "2026-12-20T11:16:32.633406+00:00"
-  },
-  {
-    "title": "China Launches Development of 6000-Meter AI-Enhanced Electric ROV",
-    "summary": "Shenhao Technology and Lujiang Innovation Laboratory have partnered to develop the 'Yuhang' series, a new generation of AI-perceived 6000-meter electric work-class ROVs. The deep-sea submersible features over 60kW of terminal power and a payload capacity of at least 250kg to support advanced marine scientific research and offshore engineering.",
+    "title": "Xiaomi SU7 Ultra Powertrain Details Emerge with 1138kW Output and Up to 630km Range",
+    "summary": "Filings from China's Ministry of Industry and Information Technology reveal powertrain and range specifications for the new Xiaomi SU7 Ultra. The high-performance EV features a tri-motor setup delivering a combined 1138kW and offers multiple battery range configurations up to 630km.",
     "category": "EVs & Robotics",
-    "search_query_en": "Yuhang ROV Shenhao Technology Lujiang Innovation Laboratory",
+    "search_query_en": "Xiaomi SU7 Ultra MIIT battery range 1138kW",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/044/804.htm",
+    "source_url": "https://www.ithome.com/1/044/838.htm",
     "western_mentions": 0,
-    "verified_at": "11:16 UTC",
-    "verified_at_iso": "2026-12-20T11:16:32.633406+00:00"
+    "verified_at": "16:56 UTC",
+    "verified_at_iso": "2026-12-20T16:56:45.712467+00:00"
   },
   {
-    "title": "China's Solar PV Recycling Wave Approaching: 1.4 Million Tons Annual Waste Expected by 2030",
-    "summary": "China is bracing for a massive wave of retired photovoltaic modules as early installations reach their end of life and tech upgrades accelerate replacements. Industry associations estimate that annual waste will reach approximately 1.4 million tons by 2030, spurring growth in specialized recycling and material recovery businesses.",
-    "category": "Other",
-    "search_query_en": "China photovoltaic recycling solar module waste 2030",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/044/802.htm",
-    "western_mentions": 0,
-    "verified_at": "11:16 UTC",
-    "verified_at_iso": "2026-12-20T11:16:32.633406+00:00"
-  },
-  {
-    "title": "UBTECH Unveils Thinker-RSI Framework to Boost Humanoid Robot Success Rate to 44%",
-    "summary": "Chinese robotics firm UBTECH has launched the Thinker-RSI self-evolution framework, integrating recursive self-improvement into full-body humanoid robot control. Real-world testing on the Walker C1 demonstrated a dramatic increase in pick-and-place task success rates from 6% to 44%.",
+    "title": "Beijing Humanoid Robot Innovation Center Achieves 'Robot-Made-Robot' Production",
+    "summary": "The Beijing Humanoid Pilot Verification Platform has successfully deployed a domestic production line where robots manufacture robots. The facility is capable of executing seven core precision assembly processes autonomously, achieving a rate of one complete humanoid robot assembled every hour.",
     "category": "EVs & Robotics",
-    "search_query_en": "UBTECH Thinker-RSI humanoid robot",
+    "search_query_en": "Beijing Humanoid Robot Innovation Center robot made robot pilot platform",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/044/790.htm",
+    "source_url": "https://www.ithome.com/1/044/835.htm",
     "western_mentions": 0,
-    "verified_at": "11:16 UTC",
-    "verified_at_iso": "2026-12-20T11:16:32.633406+00:00"
+    "verified_at": "16:56 UTC",
+    "verified_at_iso": "2026-12-20T16:56:45.712467+00:00"
   }
 ]
