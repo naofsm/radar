@@ -1,0 +1,42 @@
+name: Radar Filter
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          if [ -f requirements.txt ]; then
+            pip install -r requirements.txt
+          fi
+
+      - name: Run radar filter
+        run: python radar_filter.py
+
+      - name: Commit updated exclusives.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add exclusives.json
+          if git diff --staged --quiet; then
+            echo "No changes to exclusives.json"
+          else
+            git commit -m "Update exclusives.json"
+            git push
+          fi
