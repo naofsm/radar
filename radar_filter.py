@@ -100,5 +100,135 @@ def is_translated_western_news(title: str, summary: str) -> bool:
 def translate_and_extract_entities(
     client: genai.Client, cn_title: str, cn_summary: str
 ) -> ParsedArticle | None:
-    """Layer 1.5
+    """Layer 1.5: Translate, classify, verify origin, and extract search query."""
+    prompt = f"""
+Analyze this Chinese tech news item:
+Title: {cn_title}
+Summary: {cn_summary}
+
+Determine if it is genuinely Chinese-origin news (not translated Western news).
+Then translate it to clean editorial English, pick the best category, and extract
+2-4 specific English keywords we can use to check if Western media have covered it yet.
+"""
+    try:
+        interaction = client.interactions.create(
+            model="gemini-3.5-flash-lite",
+            input=prompt,
+            response_format={
+                "type": "text",
+                "mime_type": "application/json",
+                "schema": ParsedArticle.model_json_schema(),
+            },
+        )
+        return ParsedArticle.model_validate_json(interaction.output_text)
+    except Exception as e:
+        print(f"  [LLM ERROR] {e}")
+        return None
+
+
+def check_western_coverage(english_query: str) -> int:
+    """Layer 2: Cross-check Google News RSS (English) for hits in the last 48h."""
+    query = english_query.strip()
+    if not query:
+        return 0
+    encoded = urllib.parse.quote(f"{query} when:2d")
+    rss_url = (
+        f"https://news.google.com/rss/search?q={encoded}&hl=en-US&gl=US&ceid=US:en"
+    )
+    try:
+        resp = requests.get(rss_url, headers=HEADERS, timeout=15)
+        resp.raise_for_status()
+        feed = feedparser.parse(resp.content)
+        return len(feed.entries)
+    except Exception as e:
+        print(f"  [WARN] Western check failed for '{query}': {e}")
+        # Fail open only if lookup errored; adjust if you prefer strict drop
+        return 0
+
+
+def run_radar():
+    exclusives = []
+    now_dt = datetime.now(timezone.utc)
+    now_str = now_dt.strftime("%H:%M UTC")
+    verified_iso = now_dt.isoformat()
+
+    client = get_genai_client()
+
+    for source in CHINESE_FEEDS:
+        print(f"\nScanning {source['name']}...")
+        feed = fetch_feed(source["url"])
+        if not feed or not feed.entries:
+            print(f"  -> 0 entries parsed from {source['name']}")
+            continue
+
+        entries = feed.entries[:MAX_ITEMS_PER_FEED]
+        print(f"  -> Found {len(feed.entries)} entries. Checking first {len(entries)}...")
+
+        for entry in entries:
+            title = entry.get("title", "").strip()
+            summary = entry.get("summary", "").strip()
+            link = entry.get("link", "").strip()
+
+            if not title:
+                continue
+
+            if is_translated_western_news(title, summary):
+                print(f"  [SKIP - Blacklist] {title}")
+                continue
+
+            if client is None:
+                exclusives.append({
+                    "title": title,
+                    "summary": summary[:220],
+                    "category": "Other",
+                    "search_query_en": "",
+                    "source_name": source["name"],
+                    "source_url": link,
+                    "western_mentions": None,
+                    "verified_at": now_str,
+                    "verified_at_iso": verified_iso,
+                })
+                continue
+
+            parsed = translate_and_extract_entities(client, title, summary)
+            if not parsed:
+                continue
+
+            if not parsed.is_chinese_origin:
+                print(f"  [SKIP - Western Origin] {parsed.title_en}")
+                continue
+
+            western_hits = check_western_coverage(parsed.search_query_en)
+            if western_hits > 0 and not KEEP_UNVERIFIED_DEBUG:
+                print(
+                    f"  [SKIP - {western_hits} Western hits] "
+                    f"'{parsed.search_query_en}' | {parsed.title_en}"
+                )
+                continue
+
+            print(
+                f"  [OK] {parsed.category} | Western hits: {western_hits} | "
+                f"Query: '{parsed.search_query_en}' | {parsed.title_en}"
+            )
+
+            exclusives.append({
+                "title": parsed.title_en,
+                "summary": parsed.summary_en,
+                "category": parsed.category,
+                "search_query_en": parsed.search_query_en,
+                "source_name": source["name"],
+                "source_url": link,
+                "western_mentions": western_hits,
+                "verified_at": now_str,
+                "verified_at_iso": verified_iso,
+            })
+
+    with open("exclusives.json", "w", encoding="utf-8") as f:
+        json.dump(exclusives, f, ensure_ascii=False, indent=2)
+
+    print(f"\nDone! Saved {len(exclusives)} items to exclusives.json at {now_str}.")
+
+
+if __name__ == "__main__":
+    run_radar()
     
