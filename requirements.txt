@@ -1,2 +1,4 @@
 feedparser
 requests
+google-genai
+pydantic
