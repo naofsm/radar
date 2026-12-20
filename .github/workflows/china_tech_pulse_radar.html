@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="pt-PT" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChinaTech Pulse Radar — Exclusivos Tech < 48h</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+            serif: ['Newsreader', 'Georgia', 'Cambria', 'Times New Roman', 'serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace']
+          },
+          colors: {
+            crimson: {
+              50: '#fff1f2',
+              100: '#ffe4e6',
+              500: '#e11d48',
+              600: '#be123c',
+              700: '#9f1239',
+              800: '#881337',
+              900: '#4c0519'
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Google Fonts: Inter, Newsreader, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet" />
+
+  <style>
+    /* Subtle editorial hairline borders and drag-drop feedback */
+    .drag-active {
+      outline: 2px dashed #be123c;
+      outline-offset: -4px;
+      background-color: rgba(190, 18, 60, 0.05);
+    }
+    .line-clamp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .line-clamp-3 {
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body class="bg-stone-50 text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100 antialiased selection:bg-crimson-600 selection:text-white min-h-screen flex flex-col">
+
+  <!-- Top Status & Verification Bar -->
+  <div class="border-b border-zinc-200 dark:border-zinc-800 bg-white/95 dark:bg-zinc-900/95 backdrop-blur sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-11 flex items-center justify-between gap-3 text-xs font-mono">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <span id="radar-pulse-dot" class="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0"></span>
+        <span id="radar-status-ticker" class="truncate text-zinc-700 dark:text-zinc-300">
+          A aguardar leitura de exclusives.json...
+        </span>
+      </div>
+      <div class="flex items-center gap-3 shrink-0">
+        <span id="data-source-pill" class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300">
+          https://raw.githubusercontent.com/naofsm/radar/main/exclusives.json
+        </span>
+        <button id="btn-reload-json" type="button" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-crimson-600 hover:bg-crimson-700 text-white font-medium transition cursor-pointer" title="Recarregar JSON">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+          </svg>
+          <span>Recarregar JSON</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Demo / Fallback Banner (shown only when exclusives.json fails to load) -->
+  <div id="demo-banner" class="hidden bg-amber-50 dark:bg-amber-950/60 border-b border-amber-300 dark:border-amber-800 text-amber-950 dark:text-amber-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-sm">
+      <div class="space-y-0.5">
+        <p class="font-semibold flex items-center gap-2">
+          <span class="inline-block w-2 h-2 rounded-full bg-amber-500"></span>
+          Modo demonstração (exclusives.json não encontrado)
+        </p>
+        <p id="demo-error-detail" class="font-mono text-xs text-amber-800 dark:text-amber-300/90 break-all"></p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2 shrink-0">
+        <label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white dark:bg-zinc-900 border border-amber-300 dark:border-amber-700 text-xs font-medium cursor-pointer hover:bg-amber-100/60 dark:hover:bg-zinc-800 transition">
+          <span>Carregar .json</span>
+          <input id="file-input-banner" type="file" accept=".json,application/json" class="hidden" />
+        </label>
+        <button id="btn-open-paste-banner" type="button" class="px-3 py-1.5 rounded-lg bg-amber-900 dark:bg-amber-700 text-white text-xs font-medium hover:bg-amber-800 transition cursor-pointer">
+          Colar JSON
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Editorial Masthead -->
+  <header class="bg-white dark:bg-zinc-950 border-b border-zinc-200 dark:border-zinc-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-7">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <div class="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-crimson-700 dark:text-crimson-400 font-semibold mb-2">
+            <span class="w-2 h-2 bg-crimson-600 rounded-sm"></span>
+            Monitorização Primária • Filtro Ocidental 48h
+          </div>
+          <h1 class="font-serif text-4xl sm:text-5xl font-bold tracking-tight text-zinc-950 dark:text-white">
+            ChinaTech <span class="text-crimson-600">Pulse</span> Radar
+          </h1>
+          <p class="mt-2 text-zinc-600 dark:text-zinc-400 text-base max-w-2xl">
+            Exclusivos tecnológicos de origem chinesa nas últimas 48 horas, sem cobertura detetada nos media ocidentais — alimentado diretamente pelo seu <code class="font-mono text-xs px-1.5 py-0.5 rounded bg-zinc-100 dark:bg-zinc-800">exclusives.json</code>.
+          </p>
+        </div>
+
+        <!-- Theme & JSON Import Controls -->
+        <div class="flex flex-wrap items-center gap-2.5">
+          <label id="dropzone-label" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl border border-zinc-300 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-900 hover:border-crimson-600 dark:hover:border-crimson-500 text-sm font-medium cursor-pointer transition">
+            <svg class="w-4 h-4 text-crimson-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+            </svg>
+            <span>Importar JSON</span>
+            <input id="file-input-header" type="file" accept=".json,application/json" class="hidden" />
+          </label>
+
+          <button id="btn-open-paste" type="button" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-900 hover:bg-zinc-100 dark:hover:bg-zinc-800 text-sm font-medium transition cursor-pointer">
+            <svg class="w-4 h-4 text-zinc-600 dark:text-zinc-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+            </svg>
+            <span>Colar JSON</span>
+          </button>
+
+          <button id="btn-theme-toggle" type="button" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 text-sm font-medium hover:opacity-90 transition cursor-pointer" aria-label="Alternar tema claro ou escuro">
+            <svg id="icon-moon" class="w-4 h-4 dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+            </svg>
+            <svg id="icon-sun" class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+            <span id="theme-label" class="hidden sm:inline">Escuro</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Search & Category Filter Toolbar -->
+      <div class="mt-6 pt-5 border-t border-zinc-200 dark:border-zinc-800 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        <div id="category-filters" class="flex flex-wrap items-center gap-1.5" role="tablist" aria-label="Filtrar por categoria">
+          <!-- Populated dynamically via JS -->
+        </div>
+
+        <div class="relative w-full lg:w-80">
+          <svg class="w-4 h-4 text-zinc-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0z" />
+          </svg>
+          <input id="search-input" type="search" placeholder="Pesquisar título, entidade, fonte..." class="w-full pl-10 pr-4 py-2 rounded-xl border border-zinc-300 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-900 text-sm focus:outline-none focus:ring-2 focus:ring-crimson-600 focus:border-transparent" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="drop-zone" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-12">
+
+    <!-- Toast / Feedback Banner -->
+    <div id="toast-message" class="hidden rounded-xl border px-4 py-3 text-sm font-medium flex items-center justify-between gap-4">
+      <span id="toast-text"></span>
+      <button id="toast-close" type="button" class="text-xs opacity-70 hover:opacity-100 cursor-pointer">Fechar</button>
+    </div>
+
+    <!-- Hero Feature Card -->
+    <section id="hero-section" class="hidden">
+      <div class="flex items-center justify-between mb-3">
+        <span class="text-xs font-mono uppercase tracking-wider text-crimson-700 dark:text-crimson-400 font-semibold">
+          Destaque Principal • Radar 48h
+        </span>
+        <span id="results-count" class="text-xs font-mono text-zinc-500 dark:text-zinc-400"></span>
+      </div>
+      <div id="hero-card"></div>
+    </section>
+
+    <!-- Articles Grid -->
+    <section id="grid-section" class="hidden">
+      <div class="flex items-center justify-between mb-4">
+        <h2 class="font-serif text-2xl font-bold text-zinc-900 dark:text-white">Mais Exclusivos Verificados</h2>
+        <span id="grid-subtitle" class="text-xs font-mono text-zinc-500 dark:text-zinc-400"></span>
+      </div>
+      <div id="articles-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- Empty State (0 exclusives pass 48h filter or no search matches) -->
+    <section id="empty-state" class="hidden rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-10 sm:p-14 text-center space-y-4">
+      <div class="mx-auto w-12 h-12 rounded-full bg-crimson-50 dark:bg-crimson-950/60 text-crimson-600 flex items-center justify-center">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+      </div>
+      <h2 id="empty-title" class="font-serif text-2xl font-bold text-zinc-900 dark:text-white">
+        Sem exclusivos no filtro 48h neste ciclo
+      </h2>
+      <p id="empty-description" class="text-sm text-zinc-600 dark:text-zinc-400 max-w-xl mx-auto">
+        O radar executou mas 0 artigos passaram simultaneamente a origem chinesa e a ausência de menções ocidentais.
+      </p>
+      <p id="empty-last-run" class="text-xs font-mono text-zinc-500 dark:text-zinc-400"></p>
+      <div class="pt-2 flex flex-wrap items-center justify-center gap-3">
+        <button id="btn-reset-filters" type="button" class="px-4 py-2 rounded-xl bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 text-sm font-medium hover:opacity-90 transition cursor-pointer">
+          Limpar filtros
+        </button>
+        <button id="btn-empty-reload" type="button" class="px-4 py-2 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white text-sm font-medium transition cursor-pointer">
+          Recarregar exclusives.json
+        </button>
+      </div>
+    </section>
+
+    <!-- Radar 48h Methodology Section -->
+    <section id="methodology" class="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-6 sm:p-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-5 space-y-3">
+          <span class="text-xs font-mono uppercase tracking-widest text-crimson-700 dark:text-crimson-400 font-semibold">
+            Metodologia
+          </span>
+          <h2 class="font-serif text-3xl font-bold text-zinc-900 dark:text-white">
+            Como funciona o Radar 48h
+          </h2>
+          <p class="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+            O ficheiro <code class="font-mono text-xs px-1.5 py-0.5 rounded bg-zinc-100 dark:bg-zinc-800">exclusives.json</code> é gerado de 6 em 6 horas pelo <code class="font-mono text-xs px-1.5 py-0.5 rounded bg-zinc-100 dark:bg-zinc-800">radar_filter.py</code> no GitHub Actions, aplicando três camadas de triagem antes da publicação.
+          </p>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="rounded-xl border border-zinc-200 dark:border-zinc-800 p-4 bg-stone-50 dark:bg-zinc-950/60">
+            <div class="font-mono text-xs font-bold text-crimson-600 mb-1.5">CAMADA 1</div>
+            <h3 class="font-semibold text-sm text-zinc-900 dark:text-white mb-1">Fontes Primárias CN</h3>
+            <p class="text-xs text-zinc-600 dark:text-zinc-400 leading-relaxed">
+              Leitura de feeds RSS chineses (ITHome, 36Kr) com bloqueio de citações óbvias a meios ocidentais.
+            </p>
+          </div>
+          <div class="rounded-xl border border-zinc-200 dark:border-zinc-800 p-4 bg-stone-50 dark:bg-zinc-950/60">
+            <div class="font-mono text-xs font-bold text-crimson-600 mb-1.5">CAMADA 1.5</div>
+            <h3 class="font-semibold text-sm text-zinc-900 dark:text-white mb-1">Triagem & Entidades LLM</h3>
+            <p class="text-xs text-zinc-600 dark:text-zinc-400 leading-relaxed">
+              Validação de origem chinesa, classificação temática e extração de <code class="font-mono">search_query_en</code>.
+            </p>
+          </div>
+          <div class="rounded-xl border border-zinc-200 dark:border-zinc-800 p-4 bg-stone-50 dark:bg-zinc-950/60">
+            <div class="font-mono text-xs font-bold text-crimson-600 mb-1.5">CAMADA 2 & 3</div>
+            <h3 class="font-semibold text-sm text-zinc-900 dark:text-white mb-1">Cruzamento 48h</h3>
+            <p class="text-xs text-zinc-600 dark:text-zinc-400 leading-relaxed">
+              Consulta ao Google News RSS em inglês (<code class="font-mono">when:2d</code>); apenas itens com 0 menções passam.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter / Alert Form -->
+    <section class="rounded-2xl bg-zinc-900 dark:bg-zinc-900 border border-zinc-800 text-white p-6 sm:p-10">
+      <div class="max-w-3xl mx-auto text-center space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-crimson-400 font-semibold">
+          Alertas Diários
+        </span>
+        <h2 class="font-serif text-3xl font-bold">
+          Receba o resumo dos exclusivos antes do Ocidente
+        </h2>
+        <p class="text-sm text-zinc-300">
+          Registe o seu e-mail para acompanhar os ciclos de 6 horas do ChinaTech Pulse Radar (armazenamento local neste navegador para demonstração).
+        </p>
+        <form id="newsletter-form" class="mt-4 flex flex-col sm:flex-row gap-3 max-w-lg mx-auto">
+          <input id="newsletter-email" type="email" required placeholder="nome@exemplo.pt" class="flex-1 px-4 py-2.5 rounded-xl bg-zinc-800 border border-zinc-700 text-sm text-white placeholder:text-zinc-400 focus:outline-none focus:ring-2 focus:ring-crimson-500" />
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-sm font-semibold transition cursor-pointer">
+            Subscrever
+          </button>
+        </form>
+        <p id="newsletter-feedback" class="text-xs font-mono text-emerald-400 hidden"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 py-6 text-xs text-zinc-500 dark:text-zinc-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p>ChinaTech Pulse Radar • Leitor JSON para <code class="font-mono">radar_filter.py</code></p>
+      <p class="font-mono">Suporta <code class="font-mono">?src=https://raw.githubusercontent.com/.../exclusives.json</code></p>
+    </div>
+  </footer>
+
+  <!-- Reading Modal -->
+  <div id="article-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/65 backdrop-blur-xs" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl">
+      <div class="sticky top-0 bg-white/95 dark:bg-zinc-900/95 backdrop-blur border-b border-zinc-200 dark:border-zinc-800 px-6 py-4 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-2 flex-wrap">
+          <span id="modal-category" class="px-2.5 py-0.5 rounded-full text-xs font-mono font-semibold bg-crimson-50 dark:bg-crimson-950 text-crimson-700 dark:text-crimson-300"></span>
+          <span id="modal-mentions" class="px-2.5 py-0.5 rounded-full text-xs font-mono"></span>
+        </div>
+        <button id="modal-close" type="button" class="p-1.5 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-800 text-zinc-500 cursor-pointer" aria-label="Fechar modal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-6 space-y-5">
+        <h2 id="modal-title" class="font-serif text-2xl sm:text-3xl font-bold text-zinc-950 dark:text-white leading-snug"></h2>
+
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs font-mono text-zinc-500 dark:text-zinc-400">
+          <span id="modal-source"></span>
+          <span id="modal-freshness"></span>
+        </div>
+
+        <p id="modal-summary" class="text-base leading-relaxed text-zinc-700 dark:text-zinc-300 whitespace-pre-line"></p>
+
+        <div class="rounded-xl border border-zinc-200 dark:border-zinc-800 bg-stone-50 dark:bg-zinc-950 p-4 space-y-2">
+          <div class="text-xs font-mono uppercase tracking-wider text-zinc-500 dark:text-zinc-400">
+            Consulta de Verificação Cruzada (Inglês)
+          </div>
+          <div class="flex items-center justify-between gap-3">
+            <code id="modal-query" class="text-sm font-mono text-zinc-900 dark:text-zinc-100 break-all"></code>
+            <button id="modal-copy-query" type="button" class="shrink-0 px-3 py-1 rounded-lg border border-zinc-300 dark:border-zinc-700 text-xs font-medium hover:bg-zinc-100 dark:hover:bg-zinc-800 cursor-pointer">
+              Copiar
+            </button>
+          </div>
+        </div>
+
+        <div class="pt-2 flex flex-wrap items-center justify-between gap-3">
+          <a id="modal-source-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white text-sm font-semibold transition">
+            <span>Abrir fonte original</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7m0 0v7m0-7L10 14m-4 0H5a2 2 0 00-2 2v3a2 2 0 002 2h3a2 2 0 002-2v-1" />
+            </svg>
+          </a>
+          <button id="modal-close-secondary" type="button" class="px-4 py-2.5 rounded-xl border border-zinc-300 dark:border-zinc-700 text-sm font-medium hover:bg-zinc-100 dark:hover:bg-zinc-800 cursor-pointer">
+            Fechar
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Paste JSON Modal -->
+  <div id="paste-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/65 backdrop-blur-xs" role="dialog" aria-modal="true" aria-labelledby="paste-modal-title">
+    <div class="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl max-w-2xl w-full shadow-2xl overflow-hidden">
+      <div class="px-6 py-4 border-b border-zinc-200 dark:border-zinc-800 flex items-center justify-between">
+        <h2 id="paste-modal-title" class="font-serif text-xl font-bold text-zinc-950 dark:text-white">Colar JSON (exclusives.json)</h2>
+        <button id="paste-close" type="button" class="p-1.5 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-800 text-zinc-500 cursor-pointer" aria-label="Fechar">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="p-6 space-y-4">
+        <p class="text-xs text-zinc-600 dark:text-zinc-400">
+          Cole um array <code class="font-mono">[ ... ]</code> ou um objeto com <code class="font-mono">{ "items": [...] }</code> / <code class="font-mono">{ "exclusives": [...] }</code>.
+        </p>
+        <textarea id="paste-textarea" rows="10" placeholder='[{"title": "...", "summary": "...", "category": "AI", "search_query_en": "...", "source_name": "36Kr", "source_url": "https://...", "western_mentions": 0, "verified_at": "18:00 UTC", "verified_at_iso": "2026-12-20T18:00:00+00:00"}]' class="w-full p-3.5 rounded-xl border border-zinc-300 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-950 font-mono text-xs focus:outline-none focus:ring-2 focus:ring-crimson-600"></textarea>
+        <p id="paste-error" class="hidden text-xs font-mono text-crimson-600 dark:text-crimson-400"></p>
+        <div class="flex items-center justify-end gap-3">
+          <button id="paste-cancel" type="button" class="px-4 py-2 rounded-xl border border-zinc-300 dark:border-zinc-700 text-sm font-medium hover:bg-zinc-100 dark:hover:bg-zinc-800 cursor-pointer">
+            Cancelar
+          </button>
+          <button id="paste-apply" type="button" class="px-4 py-2 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white text-sm font-semibold cursor-pointer">
+            Aplicar JSON
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const CATEGORIES = [
+        'Todas',
+        'AI',
+        'EVs & Robotics',
+        'Semiconductors',
+        'Telecom',
+        'Entertainment Tech',
+        'Other'
+      ];
+
+      // Sample fallback dataset used ONLY if exclusives.json fails to load
+      const DEMO_FALLBACK_ITEMS = [
+        {
+          title: 'TCL Launches V-Drama & VMagic AI Studio for Global Short-Form Series',
+          summary: 'At its 2026 Global Technology Innovation Conference, TCL unveiled V-Drama for overseas vertical micro-dramas alongside the 6-stage VMagic AIGC pipeline and up to 100% GPU compute subsidies for creators.',
+          category: 'Entertainment Tech',
+          search_query_en: 'TCL V-Drama VMagic',
+          source_name: '36Kr',
+          source_url: 'https://36kr.com',
+          western_mentions: 0,
+          verified_at: '18:00 UTC',
+          verified_at_iso: new Date(Date.now() - 4 * 3600 * 1000).toISOString()
+        },
+        {
+          title: 'Dongfeng Voyah Wuhan Smart Factory Doubles International Tech Tour Bookings',
+          summary: 'State-backed dispatches highlight rising foreign demand for automated EV assembly lines, autonomous robotaxis, and robotic cafés across central China.',
+          category: 'EVs & Robotics',
+          search_query_en: 'Dongfeng Voyah Wuhan factory',
+          source_name: 'ITHome',
+          source_url: 'https://www.ithome.com',
+          western_mentions: 0,
+          verified_at: '12:00 UTC',
+          verified_at_iso: new Date(Date.now() - 10 * 3600 * 1000).toISOString()
+        },
+        {
+          title: 'Domestic EDA Vendors Pilot Photolithography OPC Cloud Clusters',
+          summary: 'Chinese chip-design software teams are testing distributed optical proximity correction pipelines tailored for mature and specialty process nodes.',
+          category: 'Semiconductors',
+          search_query_en: 'China EDA OPC cloud',
+          source_name: '36Kr',
+          source_url: 'https://36kr.com',
+          western_mentions: null,
+          verified_at: '06:00 UTC',
+          verified_at_iso: new Date(Date.now() - 18 * 3600 * 1000).toISOString()
+        }
+      ];
+
+      const state = {
+        items: [],
+        selectedCategory: 'Todas',
+        searchQuery: '',
+        sourceLabel: './exclusives.json',
+        isDemo: false,
+        lastLoadedAt: null,
+        lastRunIso: null,
+        lastRunLabel: null
+      };
+
+      // DOM References
+      const els = {
+        pulseDot: document.getElementById('radar-pulse-dot'),
+        statusTicker: document.getElementById('radar-status-ticker'),
+        sourcePill: document.getElementById('data-source-pill'),
+        btnReload: document.getElementById('btn-reload-json'),
+        demoBanner: document.getElementById('demo-banner'),
+        demoErrorDetail: document.getElementById('demo-error-detail'),
+        fileInputBanner: document.getElementById('file-input-banner'),
+        fileInputHeader: document.getElementById('file-input-header'),
+        btnOpenPaste: document.getElementById('btn-open-paste'),
+        btnOpenPasteBanner: document.getElementById('btn-open-paste-banner'),
+        btnThemeToggle: document.getElementById('btn-theme-toggle'),
+        themeLabel: document.getElementById('theme-label'),
+        categoryFilters: document.getElementById('category-filters'),
+        searchInput: document.getElementById('search-input'),
+        dropZone: document.getElementById('drop-zone'),
+        toast: document.getElementById('toast-message'),
+        toastText: document.getElementById('toast-text'),
+        toastClose: document.getElementById('toast-close'),
+        heroSection: document.getElementById('hero-section'),
+        heroCard: document.getElementById('hero-card'),
+        resultsCount: document.getElementById('results-count'),
+        gridSection: document.getElementById('grid-section'),
+        articlesGrid: document.getElementById('articles-grid'),
+        gridSubtitle: document.getElementById('grid-subtitle'),
+        emptyState: document.getElementById('empty-state'),
+        emptyTitle: document.getElementById('empty-title'),
+        emptyDescription: document.getElementById('empty-description'),
+        emptyLastRun: document.getElementById('empty-last-run'),
+        btnResetFilters: document.getElementById('btn-reset-filters'),
+        btnEmptyReload: document.getElementById('btn-empty-reload'),
+        articleModal: document.getElementById('article-modal'),
+        modalClose: document.getElementById('modal-close'),
+        modalCloseSecondary: document.getElementById('modal-close-secondary'),
+        modalCategory: document.getElementById('modal-category'),
+        modalMentions: document.getElementById('modal-mentions'),
+        modalTitle: document.getElementById('modal-title'),
+        modalSource: document.getElementById('modal-source'),
+        modalFreshness: document.getElementById('modal-freshness'),
+        modalSummary: document.getElementById('modal-summary'),
+        modalQuery: document.getElementById('modal-query'),
+        modalCopyQuery: document.getElementById('modal-copy-query'),
+        modalSourceLink: document.getElementById('modal-source-link'),
+        pasteModal: document.getElementById('paste-modal'),
+        pasteClose: document.getElementById('paste-close'),
+        pasteCancel: document.getElementById('paste-cancel'),
+        pasteTextarea: document.getElementById('paste-textarea'),
+        pasteError: document.getElementById('paste-error'),
+        pasteApply: document.getElementById('paste-apply'),
+        newsletterForm: document.getElementById('newsletter-form'),
+        newsletterEmail: document.getElementById('newsletter-email'),
+        newsletterFeedback: document.getElementById('newsletter-feedback')
+      };
+
+      // Theme initialization
+      function initTheme() {
+        const saved = localStorage.getItem('ctpr_theme');
+        const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const isDark = saved ? saved === 'dark' : prefersDark;
+        document.documentElement.classList.toggle('dark', isDark);
+        updateThemeLabel(isDark);
+      }
+
+      function updateThemeLabel(isDark) {
+        els.themeLabel.textContent = isDark ? 'Claro' : 'Escuro';
+      }
+
+      function showToast(message, isError = false) {
+        els.toastText.textContent = message;
+        els.toast.className = isError
+          ? 'rounded-xl border border-crimson-300 dark:border-crimson-800 bg-crimson-50 dark:bg-crimson-950/70 text-crimson-900 dark:text-crimson-200 px-4 py-3 text-sm font-medium flex items-center justify-between gap-4'
+          : 'rounded-xl border border-emerald-300 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-950/70 text-emerald-900 dark:text-emerald-200 px-4 py-3 text-sm font-medium flex items-center justify-between gap-4';
+        els.toast.classList.remove('hidden');
+      }
+
+      function escapeHtml(str) {
+        return String(str ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function sanitizeUrl(url) {
+        const trimmed = String(url ?? '').trim();
+        if (!trimmed) return '#';
+        try {
+          const parsed = new URL(trimmed, window.location.href);
+          if (parsed.protocol === 'https:' || parsed.protocol === 'http:') {
+            return parsed.href;
+          }
+        } catch (_) {
+          // ignore invalid URL
+        }
+        return '#';
+      }
+
+      // Normalize both root array [...] and wrapper objects { items: [...] } / { exclusives: [...] }
+      function normalizeJsonPayload(rawData) {
+        let list = [];
+        let metaIso = null;
+        let metaVerifiedAt = null;
+
+        if (Array.isArray(rawData)) {
+          list = rawData;
+        } else if (rawData && typeof rawData === 'object') {
+          if (Array.isArray(rawData.items)) list = rawData.items;
+          else if (Array.isArray(rawData.exclusives)) list = rawData.exclusives;
+          else if (Array.isArray(rawData.data)) list = rawData.data;
+          else throw new Error('JSON inválido: esperado um array [...] ou objeto com "items" / "exclusives".');
+          metaIso = rawData.verified_at_iso || rawData.generated_at || null;
+          metaVerifiedAt = rawData.verified_at || null;
+        } else {
+          throw new Error('JSON inválido: estrutura raiz não reconhecida.');
+        }
+
+        const validCategories = new Set(['AI', 'EVs & Robotics', 'Semiconductors', 'Telecom', 'Entertainment Tech', 'Other']);
+
+        const normalized = list.filter((entry) => entry && typeof entry === 'object').map((entry) => {
+          const rawCat = String(entry.category || 'Other').trim();
+          const category = validCategories.has(rawCat) ? rawCat : 'Other';
+
+          let mentions = null;
+          if (entry.western_mentions !== null && entry.western_mentions !== undefined && entry.western_mentions !== '') {
+            const parsedNum = Number(entry.western_mentions);
+            mentions = Number.isFinite(parsedNum) ? parsedNum : null;
+          }
+
+          return {
+            title: String(entry.title || 'Sem título').trim(),
+            summary: String(entry.summary || '').trim(),
+            category,
+            search_query_en: String(entry.search_query_en || '').trim(),
+            source_name: String(entry.source_name || 'Fonte CN').trim(),
+            source_url: sanitizeUrl(entry.source_url || '#'),
+            western_mentions: mentions,
+            verified_at: String(entry.verified_at || '').trim(),
+            verified_at_iso: String(entry.verified_at_iso || '').trim()
+          };
+        });
+
+        const latestIso = normalized.map((x) => x.verified_at_iso).filter(Boolean).sort().pop() || metaIso;
+        const latestLabel = normalized.map((x) => x.verified_at).filter(Boolean).pop() || metaVerifiedAt;
+
+        return { items: normalized, latestIso, latestLabel };
+      }
+
+      // Compute relative age & 48h freshness metadata
+      function getFreshnessInfo(item) {
+        const iso = item.verified_at_iso;
+        const fallbackLabel = item.verified_at || 'Hora desconhecida';
+
+        if (!iso) {
+          return {
+            label: fallbackLabel,
+            relative: '',
+            isFresh48h: null,
+            badgeText: fallbackLabel
+          };
+        }
+
+        const ts = Date.parse(iso);
+        if (Number.isNaN(ts)) {
+          return {
+            label: fallbackLabel,
+            relative: '',
+            isFresh48h: null,
+            badgeText: fallbackLabel
+          };
+        }
+
+        const diffMs = Date.now() - ts;
+        const diffHours = diffMs / (1000 * 60 * 60);
+        const isFresh48h = diffHours <= 48;
+
+        let relative = '';
+        if (diffMs < 0) {
+          relative = 'agora';
+        } else if (diffHours < 1) {
+          const mins = Math.max(1, Math.round(diffMs / 60000));
+          relative = `há ${mins} min`;
+        } else if (diffHours < 48) {
+          relative = `há ${Math.floor(diffHours)}h`;
+        } else {
+          const days = Math.floor(diffHours / 24);
+          relative = `há ${days}d (>48h)`;
+        }
+
+        return {
+          label: fallbackLabel,
+          relative,
+          isFresh48h,
+          badgeText: `${relative} • ${fallbackLabel}`
+        };
+      }
+
+      function renderMentionsBadge(mentions) {
+        if (mentions === null || mentions === undefined) {
+          return `<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-mono bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 border border-zinc-200 dark:border-zinc-700">Não verificado</span>`;
+        }
+        if (mentions === 0) {
+          return `<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-mono bg-emerald-50 dark:bg-emerald-950/70 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">0 menções ocidentais</span>`;
+        }
+        return `<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-mono bg-amber-50 dark:bg-amber-950/70 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800">${mentions} menções ocidentais</span>`;
+      }
+
+      function renderFreshnessBadge(freshness) {
+        if (freshness.isFresh48h === true) {
+          return `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-mono bg-crimson-50 dark:bg-crimson-950/60 text-crimson-700 dark:text-crimson-300">&lt;48h • ${escapeHtml(freshness.relative || freshness.label)}</span>`;
+        }
+        if (freshness.isFresh48h === false) {
+          return `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-mono bg-zinc-100 dark:bg-zinc-800 text-zinc-500 dark:text-zinc-400">${escapeHtml(freshness.relative || freshness.label)}</span>`;
+        }
+        return `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-mono bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300">${escapeHtml(freshness.label)}</span>`;
+      }
+
+      function renderCategoryFilters() {
+        els.categoryFilters.innerHTML = CATEGORIES.map((cat) => {
+          const active = state.selectedCategory === cat;
+          const classes = active
+            ? 'bg-crimson-600 text-white border-crimson-600'
+            : 'bg-white dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300 border-zinc-200 dark:border-zinc-800 hover:border-crimson-600 dark:hover:border-crimson-500';
+          return `<button type="button" data-category="${escapeHtml(cat)}" class="cat-btn px-3 py-1.5 rounded-full text-xs font-medium border transition cursor-pointer ${classes}">${escapeHtml(cat)}</button>`;
+        }).join('');
+
+        els.categoryFilters.querySelectorAll('.cat-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.selectedCategory = btn.getAttribute('data-category');
+            renderCategoryFilters();
+            renderArticles();
+          });
+        });
+      }
+
+      function getFilteredItems() {
+        const q = state.searchQuery.trim().toLowerCase();
+        return state.items.filter((item) => {
+          const matchesCat = state.selectedCategory === 'Todas' || item.category === state.selectedCategory;
+          if (!matchesCat) return false;
+          if (!q) return true;
+          const haystack = `${item.title} ${item.summary} ${item.source_name} ${item.search_query_en} ${item.category}`.toLowerCase();
+          return haystack.includes(q);
+        });
+      }
+
+      function updateStatusBar() {
+        const verifiedZeroCount = state.items.filter((i) => i.western_mentions === 0).length;
+        const modeTag = state.isDemo ? 'DEMO' : 'LIVE';
+        const runInfo = state.lastRunLabel ? ` • Último ciclo: ${state.lastRunLabel}` : '';
+        els.statusTicker.textContent = `[${modeTag}] ${state.items.length} itens carregados (${verifiedZeroCount} com 0 menções ocidentais)${runInfo}`;
+        els.sourcePill.textContent = state.sourceLabel;
+        els.pulseDot.className = state.isDemo
+          ? 'inline-block w-2 h-2 rounded-full bg-amber-500 shrink-0'
+          : 'inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0';
+      }
+
+      function renderArticles() {
+        updateStatusBar();
+        const filtered = getFilteredItems();
+
+        if (filtered.length === 0) {
+          els.heroSection.classList.add('hidden');
+          els.gridSection.classList.add('hidden');
+          els.emptyState.classList.remove('hidden');
+
+          if (state.items.length === 0) {
+            els.emptyTitle.textContent = 'Sem exclusivos no filtro 48h neste ciclo';
+            els.emptyDescription.textContent = 'O ficheiro exclusives.json está vazio (0 artigos passaram a triagem de origem chinesa e 0 menções ocidentais).';
+            els.emptyLastRun.textContent = state.lastRunLabel || state.lastRunIso
+              ? `Última execução registada: ${state.lastRunLabel || ''} ${state.lastRunIso ? `(${state.lastRunIso})` : ''}`
+              : 'Sem timestamp de execução disponível no JSON.';
+          } else {
+            els.emptyTitle.textContent = 'Nenhum resultado para os filtros atuais';
+            els.emptyDescription.textContent = 'Experimente limpar a pesquisa ou selecionar outra categoria.';
+            els.emptyLastRun.textContent = '';
+          }
+          return;
+        }
+
+        els.emptyState.classList.add('hidden');
+        els.heroSection.classList.remove('hidden');
+        els.resultsCount.textContent = `${filtered.length} ${filtered.length === 1 ? 'artigo' : 'artigos'}`;
+
+        const [lead, ...rest] = filtered;
+        const leadFresh = getFreshnessInfo(lead);
+
+        els.heroCard.innerHTML = `
+          <article class="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-6 sm:p-8 shadow-xs hover:border-crimson-600/50 transition">
+            <div class="flex flex-wrap items-center gap-2 mb-4">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-mono font-semibold bg-crimson-600 text-white">${escapeHtml(lead.category)}</span>
+              ${renderMentionsBadge(lead.western_mentions)}
+              ${renderFreshnessBadge(leadFresh)}
+            </div>
+            <h2 class="font-serif text-2xl sm:text-4xl font-bold text-zinc-950 dark:text-white leading-tight">
+              <button type="button" data-open-idx="0" class="open-article-btn text-left hover:text-crimson-600 dark:hover:text-crimson-400 transition cursor-pointer">
+                ${escapeHtml(lead.title)}
+              </button>
+            </h2>
+            <p class="mt-3 text-base text-zinc-600 dark:text-zinc-300 leading-relaxed max-w-4xl">
+              ${escapeHtml(lead.summary)}
+            </p>
+            <div class="mt-6 pt-5 border-t border-zinc-100 dark:border-zinc-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-zinc-500 dark:text-zinc-400">
+                <span class="font-semibold text-zinc-800 dark:text-zinc-200">${escapeHtml(lead.source_name)}</span>
+                ${lead.search_query_en ? `<span class="px-2 py-0.5 rounded bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300">query: ${escapeHtml(lead.search_query_en)}</span>` : ''}
+              </div>
+              <div class="flex items-center gap-3">
+                <button type="button" data-open-idx="0" class="open-article-btn px-4 py-2 rounded-xl bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 text-xs font-semibold hover:opacity-90 transition cursor-pointer">
+                  Ler resumo completo
+                </button>
+                <a href="${escapeHtml(lead.source_url)}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-zinc-300 dark:border-zinc-700 text-xs font-semibold hover:bg-zinc-100 dark:hover:bg-zinc-800 transition">
+                  Fonte original ↗
+                </a>
+              </div>
+            </div>
+          </article>
+        `;
+
+        if (rest.length > 0) {
+          els.gridSection.classList.remove('hidden');
+          els.gridSubtitle.textContent = `${rest.length} adicionais`;
+          els.articlesGrid.innerHTML = rest.map((item, i) => {
+            const idx = i + 1;
+            const fresh = getFreshnessInfo(item);
+            return `
+              <article class="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-5 flex flex-col justify-between gap-4 hover:border-crimson-600/50 transition">
+                <div class="space-y-3">
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-mono font-semibold bg-crimson-50 dark:bg-crimson-950/70 text-crimson-700 dark:text-crimson-300">${escapeHtml(item.category)}</span>
+                    ${renderFreshnessBadge(fresh)}
+                  </div>
+                  <h3 class="font-serif text-xl font-bold text-zinc-950 dark:text-white leading-snug">
+                    <button type="button" data-open-idx="${idx}" class="open-article-btn text-left hover:text-crimson-600 dark:hover:text-crimson-400 transition cursor-pointer">
+                      ${escapeHtml(item.title)}
+                    </button>
+                  </h3>
+                  <p class="text-sm text-zinc-600 dark:text-zinc-400 line-clamp-3 leading-relaxed">
+                    ${escapeHtml(item.summary)}
+                  </p>
+                  <div class="pt-1">
+                    ${renderMentionsBadge(item.western_mentions)}
+                  </div>
+                </div>
+
+                <div class="pt-4 border-t border-zinc-100 dark:border-zinc-800 space-y-2.5">
+                  <div class="flex items-center justify-between gap-2 text-xs font-mono text-zinc-500 dark:text-zinc-400">
+                    <span class="font-semibold text-zinc-800 dark:text-zinc-200 truncate">${escapeHtml(item.source_name)}</span>
+                    <a href="${escapeHtml(item.source_url)}" target="_blank" rel="noopener noreferrer" class="text-crimson-600 dark:text-crimson-400 hover:underline shrink-0">
+                      Fonte ↗
+                    </a>
+                  </div>
+                  ${item.search_query_en ? `<div class="text-[11px] font-mono px-2 py-1 rounded bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 truncate" title="${escapeHtml(item.search_query_en)}">🔍 ${escapeHtml(item.search_query_en)}</div>` : ''}
+                </div>
+              </article>
+            `;
+          }).join('');
+        } else {
+          els.gridSection.classList.add('hidden');
+          els.articlesGrid.innerHTML = '';
+        }
+
+        // Bind modal openers using filtered list
+        document.querySelectorAll('.open-article-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const idx = Number(btn.getAttribute('data-open-idx'));
+            if (filtered[idx]) openArticleModal(filtered[idx]);
+          });
+        });
+      }
+
+      function openArticleModal(item) {
+        const fresh = getFreshnessInfo(item);
+        els.modalCategory.textContent = item.category;
+        els.modalMentions.innerHTML = renderMentionsBadge(item.western_mentions);
+        els.modalTitle.textContent = item.title;
+        els.modalSource.textContent = `Fonte: ${item.source_name}`;
+        els.modalFreshness.textContent = `Verificado: ${fresh.badgeText}${item.verified_at_iso ? ` (${item.verified_at_iso})` : ''}`;
+        els.modalSummary.textContent = item.summary || 'Sem resumo disponível.';
+        els.modalQuery.textContent = item.search_query_en || '—';
+        els.modalSourceLink.href = sanitizeUrl(item.source_url);
+        els.articleModal.classList.remove('hidden');
+        els.articleModal.classList.add('flex');
+      }
+
+      function closeArticleModal() {
+        els.articleModal.classList.add('hidden');
+        els.articleModal.classList.remove('flex');
+      }
+
+      function openPasteModal() {
+        els.pasteError.classList.add('hidden');
+        els.pasteModal.classList.remove('hidden');
+        els.pasteModal.classList.add('flex');
+      }
+
+      function closePasteModal() {
+        els.pasteModal.classList.add('hidden');
+        els.pasteModal.classList.remove('flex');
+      }
+
+      function applyJsonText(jsonText, sourceLabel, isDemo = false) {
+        const parsed = JSON.parse(jsonText);
+        const normalized = normalizeJsonPayload(parsed);
+        state.items = normalized.items;
+        state.sourceLabel = sourceLabel;
+        state.isDemo = isDemo;
+        state.lastLoadedAt = new Date().toISOString();
+        state.lastRunIso = normalized.latestIso;
+        state.lastRunLabel = normalized.latestLabel;
+
+        els.demoBanner.classList.toggle('hidden', !isDemo);
+        renderArticles();
+        showToast(`Carregados ${state.items.length} registos de ${sourceLabel}.`, false);
+      }
+
+      function handleFileUpload(file) {
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          try {
+            applyJsonText(String(e.target.result || ''), file.name, false);
+          } catch (err) {
+            showToast(`Erro ao ler ${file.name}: ${err.message}`, true);
+          }
+        };
+        reader.readAsText(file, 'utf-8');
+      }
+
+      async function loadPrimaryJson() {
+        const params = new URLSearchParams(window.location.search);
+        const customSrc = params.get('src');
+        const targetUrl = customSrc ? customSrc : './exclusives.json';
+        const displayLabel = customSrc ? 'URL (?src=)' : './exclusives.json';
+
+        els.statusTicker.textContent = `A carregar ${displayLabel}...`;
+
+        try {
+          const resp = await fetch(targetUrl, { cache: 'no-store' });
+          if (!resp.ok) {
+            throw new Error(`HTTP ${resp.status} ${resp.statusText}`);
+          }
+          const text = await resp.text();
+          applyJsonText(text, displayLabel, false);
+        } catch (err) {
+          els.demoErrorDetail.textContent = `Falha ao obter "${targetUrl}": ${err.message}`;
+          els.demoBanner.classList.remove('hidden');
+          state.items = DEMO_FALLBACK_ITEMS;
+          state.sourceLabel = 'Demonstração (fallback)';
+          state.isDemo = true;
+          state.lastRunLabel = '18:00 UTC';
+          renderArticles();
+        }
+      }
+
+      // Event Listeners
+      els.btnReload.addEventListener('click', loadPrimaryJson);
+      els.btnEmptyReload.addEventListener('click', loadPrimaryJson);
+
+      els.btnResetFilters.addEventListener('click', () => {
+        state.selectedCategory = 'Todas';
+        state.searchQuery = '';
+        els.searchInput.value = '';
+        renderCategoryFilters();
+        renderArticles();
+      });
+
+      els.searchInput.addEventListener('input', (e) => {
+        state.searchQuery = e.target.value;
+        renderArticles();
+      });
+
+      els.btnThemeToggle.addEventListener('click', () => {
+        const nextDark = !document.documentElement.classList.contains('dark');
+        document.documentElement.classList.toggle('dark', nextDark);
+        localStorage.setItem('ctpr_theme', nextDark ? 'dark' : 'light');
+        updateThemeLabel(nextDark);
+      });
+
+      els.fileInputHeader.addEventListener('change', (e) => handleFileUpload(e.target.files?.[0]));
+      els.fileInputBanner.addEventListener('change', (e) => handleFileUpload(e.target.files?.[0]));
+
+      // Drag-and-drop JSON support
+      ['dragenter', 'dragover'].forEach((evt) => {
+        els.dropZone.addEventListener(evt, (e) => {
+          e.preventDefault();
+          els.dropZone.classList.add('drag-active');
+        });
+      });
+      ['dragleave', 'drop'].forEach((evt) => {
+        els.dropZone.addEventListener(evt, (e) => {
+          e.preventDefault();
+          els.dropZone.classList.remove('drag-active');
+        });
+      });
+      els.dropZone.addEventListener('drop', (e) => {
+        const file = e.dataTransfer?.files?.[0];
+        if (file) handleFileUpload(file);
+      });
+
+      // Paste JSON modal controls
+      els.btnOpenPaste.addEventListener('click', openPasteModal);
+      els.btnOpenPasteBanner.addEventListener('click', openPasteModal);
+      els.pasteClose.addEventListener('click', closePasteModal);
+      els.pasteCancel.addEventListener('click', closePasteModal);
+      els.pasteApply.addEventListener('click', () => {
+        try {
+          const text = els.pasteTextarea.value.trim();
+          if (!text) throw new Error('Cole algum conteúdo JSON antes de aplicar.');
+          applyJsonText(text, 'JSON colado', false);
+          closePasteModal();
+        } catch (err) {
+          els.pasteError.textContent = err.message;
+          els.pasteError.classList.remove('hidden');
+        }
+      });
+
+      // Article modal controls
+      els.modalClose.addEventListener('click', closeArticleModal);
+      els.modalCloseSecondary.addEventListener('click', closeArticleModal);
+      els.articleModal.addEventListener('click', (e) => {
+        if (e.target === els.articleModal) closeArticleModal();
+      });
+      els.pasteModal.addEventListener('click', (e) => {
+        if (e.target === els.pasteModal) closePasteModal();
+      });
+
+      els.modalCopyQuery.addEventListener('click', () => {
+        const text = els.modalQuery.textContent || '';
+        const temp = document.createElement('textarea');
+        temp.value = text;
+        document.body.appendChild(temp);
+        temp.select();
+        try {
+          document.execCommand('copy');
+          els.modalCopyQuery.textContent = 'Copiado!';
+          setTimeout(() => { els.modalCopyQuery.textContent = 'Copiar'; }, 1500);
+        } finally {
+          document.body.removeChild(temp);
+        }
+      });
+
+      els.toastClose.addEventListener('click', () => els.toast.classList.add('hidden'));
+
+      // Newsletter form (local demo persistence)
+      els.newsletterForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const email = els.newsletterEmail.value.trim();
+        if (!email) return;
+        const list = JSON.parse(localStorage.getItem('ctpr_subscribers') || '[]');
+        if (!list.includes(email)) list.push(email);
+        localStorage.setItem('ctpr_subscribers', JSON.stringify(list));
+        els.newsletterFeedback.textContent = `Subscrição guardada localmente para ${email}.`;
+        els.newsletterFeedback.classList.remove('hidden');
+        els.newsletterEmail.value = '';
+      });
+
+      // Boot
+      initTheme();
+      renderCategoryFilters();
+      loadPrimaryJson();
+    })();
+  </script>
+</body>
+</html>
