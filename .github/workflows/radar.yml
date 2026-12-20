@@ -1,9 +1,9 @@
-name: Radar Filter
+name: ChinaTech Pulse Radar
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
-  workflow_dispatch:
+    - cron: '0 */6 * * *' # Runs every 6 hours
+  workflow_dispatch:       # Lets you trigger it manually
 
 permissions:
   contents: write
@@ -13,30 +13,25 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
 
       - name: Set up Python
-        uses: actions/setup-python@v7
+        uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: '3.12'
 
       - name: Install dependencies
-        run: |
-          if [ -f requirements.txt ]; then
-            pip install -r requirements.txt
-          fi
+        run: pip install -r requirements.txt
 
-      - name: Run radar filter
+      - name: Run radar_filter.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python radar_filter.py
 
       - name: Commit updated exclusives.json
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
           git add exclusives.json
-          if git diff --staged --quiet; then
-            echo "No changes to exclusives.json"
-          else
-            git commit -m "Update exclusives.json"
-            git push
-          fi
+          git diff --quiet && git diff --staged --quiet || git commit -m "Update exclusives.json"
+          git push
