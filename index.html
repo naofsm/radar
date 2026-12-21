@@ -58,6 +58,17 @@
       overflow: hidden;
     }
   </style>
+  <div id="visit-counter" style="
+    background: #111827;
+    color: #f9fafb;
+    font-size: 13px;
+    font-family: system-ui, sans-serif;
+    text-align: center;
+    padding: 6px 12px;
+    border-bottom: 1px solid #374151;
+      ">
+  Visits: <strong id="visit-count">—</strong>
+  </div>
 </head>
 <body class="bg-stone-50 text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100 antialiased selection:bg-crimson-600 selection:text-white min-h-screen flex flex-col">
 
@@ -1000,5 +1011,30 @@
       loadPrimaryJson();
     })();
   </script>
+
+  <script>
+  (async function updateVisitCounter() {
+    const el = document.getElementById('visit-count');
+    // Namespace único para o teu site no GitHub Pages
+    const namespace = 'naofsm-radar';
+    const key = 'visits';
+    const apiUrl = `https://api.counterapi.dev/v1/${namespace}/${key}/up`;
+
+    try {
+      const res = await fetch(apiUrl);
+      if (!res.ok) throw new Error('Counter API error');
+      const data = await res.json();
+      if (typeof data.count === 'number') {
+        el.textContent = data.count.toLocaleString('en-US');
+        return;
+      }
+    } catch (err) {
+      // Fallback: apenas para não ficar vazio se houver adblocker/offline
+      el.textContent = 'Live';
+    }
+  })();
+</script>
+
+  
 </body>
 </html>
