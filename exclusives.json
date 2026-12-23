@@ -1,46 +1,57 @@
 [
   {
-    "title": "TCL Launches C12M SQD-Mini LED Flagship TV Series Starting at 14,999 RMB",
-    "summary": "TCL has officially released its C12M SQD-Mini LED flagship TV series in China, featuring sizes ranging from 65 to 98 inches and prices starting at 14,999 RMB. The lineup utilizes TCL's proprietary SQD-Mini LED technology, the TSR AI chip, and HVA panel technology to achieve up to 6500 nits of peak brightness and 100% BT.2020 color gamut.",
-    "category": "Entertainment Tech",
-    "search_query_en": "TCL C12M SQD Mini LED TV",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/046/561.htm",
-    "western_mentions": 0,
-    "verified_at": "13:14 UTC",
-    "verified_at_iso": "2026-12-23T13:14:44.080580+00:00"
-  },
-  {
-    "title": "SenseTime Releases SenseNova Decision 4B Open-Source Multimodal Model",
-    "summary": "SenseTime has officially released the SenseNova Decision 4B, a lightweight open-source multimodal decision-making and localization model. The 4B parameter model boasts fast response times, high accuracy, and low deployment costs while outperforming several international closed-source models in benchmark tests.",
+    "title": "Tencent Shuts Down QClaw: WeChat Remote Work AI Assistant Ends Operations",
+    "summary": "Tencent has officially shut down its WeChat remote work AI assistant, QClaw, developed by the Tencent PC Manager team. Originally launched in March, the service ceased all features except data backup and migration following a phased wind-down announced earlier this year.",
     "category": "AI",
-    "search_query_en": "SenseTime SenseNova Decision 4B",
+    "search_query_en": "Tencent QClaw WeChat AI assistant shut down",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/046/560.htm",
+    "source_url": "https://www.ithome.com/1/046/607.htm",
     "western_mentions": 0,
-    "verified_at": "13:14 UTC",
-    "verified_at_iso": "2026-12-23T13:14:44.080580+00:00"
+    "verified_at": "22:38 UTC",
+    "verified_at_iso": "2026-12-23T22:38:36.111993+00:00"
   },
   {
-    "title": "Hisense Unveils U500T 5.1-Channel Dolby Atmos Soundbar Co-Tuned with Devialet",
-    "summary": "Hisense has officially launched the U500T soundbar in China, priced at 2,499 yuan. Featuring a true 5.1-channel architecture with a total output of 660W, the system includes a dedicated subwoofer and rear surround speakers co-tuned with Devialet.",
-    "category": "Entertainment Tech",
-    "search_query_en": "Hisense U500T soundbar Devialet",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/046/559.htm",
-    "western_mentions": 0,
-    "verified_at": "13:14 UTC",
-    "verified_at_iso": "2026-12-23T13:14:44.080580+00:00"
-  },
-  {
-    "title": "Shanxi Market Regulation Bureau Cracks Down on Five Ghost Kitchen and Food Delivery Fraud Cases",
-    "summary": "The Shanxi Provincial Market Supervision Administration has publicized five typical cases targeting \"ghost restaurants\" and online catering violations, focusing on fake registration materials and platform screening failures. The crackdown involves multiple fines, confiscation of illegal gains, and criminal investigations into forged documents.",
+    "title": "Huawei HarmonyOS Secretly Adds Exclusive 'Far Ahead' Emoji",
+    "summary": "A newly discovered Easter egg in Huawei's HarmonyOS reveals an exclusive custom emoji featuring the catchphrase 'Far Ahead.' The unique symbol currently only displays properly on HarmonyOS devices, appearing blank on Android and as a question mark on iOS.",
     "category": "Other",
-    "search_query_en": "Shanxi ghost kitchen delivery fraud food safety",
+    "search_query_en": "Huawei HarmonyOS Far Ahead emoji Easter egg",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/046/556.htm",
+    "source_url": "https://www.ithome.com/1/046/606.htm",
     "western_mentions": 0,
-    "verified_at": "13:14 UTC",
-    "verified_at_iso": "2026-12-23T13:14:44.080580+00:00"
+    "verified_at": "22:38 UTC",
+    "verified_at_iso": "2026-12-23T22:38:36.111993+00:00"
+  },
+  {
+    "title": "WeChat HarmonyOS Beta Brings Major Feature Parity and Immersive Video Updates",
+    "summary": "Tencent has rolled out WeChat version 8.0.25.32 for Huawei's HarmonyOS, featuring extensive updates including interactive chat animations, enhanced video-sharing tools, and immersive display support for vertical videos. This beta version brings the native HarmonyOS app closer to full feature parity with its mainstream mobile counterparts.",
+    "category": "Telecom",
+    "search_query_en": "WeChat HarmonyOS beta version 8.0.25",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/046/603.htm",
+    "western_mentions": 0,
+    "verified_at": "22:38 UTC",
+    "verified_at_iso": "2026-12-23T22:38:36.111993+00:00"
+  },
+  {
+    "title": "Xiaomi Launches Mijia High-Speed Water Ion Hair Dryer 2",
+    "summary": "Xiaomi has launched the Mijia High-Speed Water Ion Hair Dryer 2 with a presale price of 269 RMB. The lightweight, ergonomically designed dryer features a high-speed motor, triple ion hair care technology, and a dedicated low-temperature child mode.",
+    "category": "Other",
+    "search_query_en": "Xiaomi Mijia High Speed Water Ion Hair Dryer 2",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/046/599.htm",
+    "western_mentions": 0,
+    "verified_at": "22:38 UTC",
+    "verified_at_iso": "2026-12-23T22:38:36.111993+00:00"
+  },
+  {
+    "title": "SAIC Audi App HarmonyOS Public Beta Launches on Huawei AppGallery",
+    "summary": "The SAIC Audi App HarmonyOS public beta version is now available on Huawei's AppGallery, offering features such as 3D vehicle displays, community interaction, and a lifestyle mall. This move aligns SAIC Audi with other major joint-venture and foreign automakers adopting Huawei's domestic operating system.",
+    "category": "EVs & Robotics",
+    "search_query_en": "SAIC Audi HarmonyOS Huawei AppGallery",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/046/598.htm",
+    "western_mentions": 0,
+    "verified_at": "22:38 UTC",
+    "verified_at_iso": "2026-12-23T22:38:36.111993+00:00"
   }
 ]
