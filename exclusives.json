@@ -1,13 +1,46 @@
 [
   {
-    "title": "Westlake University and Alibaba DAMO Academy Secure FDA Approval for AI-Developed Parkinson's Drug",
-    "summary": "Westlake University and Alibaba's DAMO Academy have leveraged their proprietary AI virtual stem cell model, Qiyuan, to develop a novel Parkinson's disease cell therapy that has received FDA investigational new drug approval. This breakthrough marks a significant milestone in transitioning AI-driven drug discovery from virtual simulations to real-world clinical trials.",
-    "category": "AI",
-    "search_query_en": "Westlake University Alibaba DAMO Qiyuan FDA Parkinson",
+    "title": "TCL Launches C12M SQD-Mini LED Flagship TV Series Starting at 14,999 RMB",
+    "summary": "TCL has officially released its C12M SQD-Mini LED flagship TV series in China, featuring sizes ranging from 65 to 98 inches and prices starting at 14,999 RMB. The lineup utilizes TCL's proprietary SQD-Mini LED technology, the TSR AI chip, and HVA panel technology to achieve up to 6500 nits of peak brightness and 100% BT.2020 color gamut.",
+    "category": "Entertainment Tech",
+    "search_query_en": "TCL C12M SQD Mini LED TV",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/046/176.htm",
+    "source_url": "https://www.ithome.com/1/046/561.htm",
     "western_mentions": 0,
-    "verified_at": "05:03 UTC",
-    "verified_at_iso": "2026-12-23T05:03:07.511296+00:00"
+    "verified_at": "13:14 UTC",
+    "verified_at_iso": "2026-12-23T13:14:44.080580+00:00"
+  },
+  {
+    "title": "SenseTime Releases SenseNova Decision 4B Open-Source Multimodal Model",
+    "summary": "SenseTime has officially released the SenseNova Decision 4B, a lightweight open-source multimodal decision-making and localization model. The 4B parameter model boasts fast response times, high accuracy, and low deployment costs while outperforming several international closed-source models in benchmark tests.",
+    "category": "AI",
+    "search_query_en": "SenseTime SenseNova Decision 4B",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/046/560.htm",
+    "western_mentions": 0,
+    "verified_at": "13:14 UTC",
+    "verified_at_iso": "2026-12-23T13:14:44.080580+00:00"
+  },
+  {
+    "title": "Hisense Unveils U500T 5.1-Channel Dolby Atmos Soundbar Co-Tuned with Devialet",
+    "summary": "Hisense has officially launched the U500T soundbar in China, priced at 2,499 yuan. Featuring a true 5.1-channel architecture with a total output of 660W, the system includes a dedicated subwoofer and rear surround speakers co-tuned with Devialet.",
+    "category": "Entertainment Tech",
+    "search_query_en": "Hisense U500T soundbar Devialet",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/046/559.htm",
+    "western_mentions": 0,
+    "verified_at": "13:14 UTC",
+    "verified_at_iso": "2026-12-23T13:14:44.080580+00:00"
+  },
+  {
+    "title": "Shanxi Market Regulation Bureau Cracks Down on Five Ghost Kitchen and Food Delivery Fraud Cases",
+    "summary": "The Shanxi Provincial Market Supervision Administration has publicized five typical cases targeting \"ghost restaurants\" and online catering violations, focusing on fake registration materials and platform screening failures. The crackdown involves multiple fines, confiscation of illegal gains, and criminal investigations into forged documents.",
+    "category": "Other",
+    "search_query_en": "Shanxi ghost kitchen delivery fraud food safety",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/046/556.htm",
+    "western_mentions": 0,
+    "verified_at": "13:14 UTC",
+    "verified_at_iso": "2026-12-23T13:14:44.080580+00:00"
   }
 ]
