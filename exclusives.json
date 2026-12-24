@@ -1,13 +1,46 @@
 [
   {
-    "title": "Xiaomi Acquires Stake in CALB for HK$7.79 Billion to Deepen EV Battery Partnership",
-    "summary": "Xiaomi's subsidiary is investing HK$7.79 billion to acquire new H shares in battery maker CALB, raising its total stake to approximately 5.71 percent. The partnership will fund the construction of advanced power system facilities to support the production of Xiaomi's proprietary Dragon Scale batteries.",
+    "title": "BYD Executive Applauds New China Standard Requiring Physical Buttons in Cars",
+    "summary": "BYD Executive Vice President He Zhiqi stated that the new national standard requiring physical buttons for nine core car functions prioritizes safety over minimalist screen-only designs. He emphasized that physical controls allow drivers to rely on muscle memory rather than looking at menus while driving.",
     "category": "EVs & Robotics",
-    "search_query_en": "Xiaomi CALB Dragon Scale battery",
+    "search_query_en": "BYD He Zhiqi physical buttons MIIT standard",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/046/797.htm",
+    "source_url": "https://www.ithome.com/1/047/192.htm",
     "western_mentions": 0,
-    "verified_at": "05:10 UTC",
-    "verified_at_iso": "2026-12-24T05:10:47.620963+00:00"
+    "verified_at": "13:24 UTC",
+    "verified_at_iso": "2026-12-24T13:24:30.687131+00:00"
+  },
+  {
+    "title": "Hanvon Launches M10 Max E-Ink Office Tablet with Snapdragon Chip and AI Features",
+    "summary": "Hanvon has officially released its M10 Max e-paper office tablet, featuring a 13.3-inch Oxide display and a Qualcomm 4nm octa-core processor. Priced at 6,999 RMB, the device offers advanced AI transcription, local offline security options, and 8,192 levels of pressure sensitivity.",
+    "category": "Other",
+    "search_query_en": "Hanvon M10 Max e-ink tablet",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/047/190.htm",
+    "western_mentions": 0,
+    "verified_at": "13:24 UTC",
+    "verified_at_iso": "2026-12-24T13:24:30.687131+00:00"
+  },
+  {
+    "title": "Dianping Debunks Negative Review Algorithm Myth and Outlines Anti-Extortion Tools",
+    "summary": "Meituan's Dianping clarified that all user reviews carry equal baseline weight, dismissing rumors propagated by gray-market agencies about algorithms favoring negative feedback. The platform also detailed reporting mechanisms and AI-backed measures to protect merchants from malicious review extortion.",
+    "category": "Other",
+    "search_query_en": "Dianping negative review algorithm Meituan extortion",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/047/185.htm",
+    "western_mentions": 0,
+    "verified_at": "13:24 UTC",
+    "verified_at_iso": "2026-12-24T13:24:30.687131+00:00"
+  },
+  {
+    "title": "Chinese Smartphone Market is Hell-Level Difficulty: Industry Executive",
+    "summary": "Tech executive Wang Teng stated that the Chinese smartphone market presents a 'hell-level difficulty' due to the dominance of Apple and Huawei in the high-end segment. Despite these fierce challenges, domestic brands continue to leverage core strengths in imaging and ecosystems to compete.",
+    "category": "Other",
+    "search_query_en": "Wang Teng Chinese smartphone market Apple Huawei",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/047/181.htm",
+    "western_mentions": 0,
+    "verified_at": "13:24 UTC",
+    "verified_at_iso": "2026-12-24T13:24:30.687131+00:00"
   }
 ]
