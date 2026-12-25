@@ -1,24 +1,46 @@
 [
   {
-    "title": "Mechrevo Teases Next-Gen Flagship Gaming Laptop for CES 2027 with Integrated RGB Tail-Lighting",
-    "summary": "Chinese laptop maker Mechrevo has released teaser materials for its upcoming flagship gaming laptop ahead of CES 2027, highlighting a sleek chassis overhaul with integrated rear RGB lighting. The new machines are expected to feature next-generation mobile processors like Intel Nova Lake and AMD Medusa Point.",
+    "title": "China, Myanmar, and Thailand Police Crackdown on Myawaddy Scam Syndicates",
+    "summary": "Police forces from China, Myanmar, and Thailand have successfully arrested 478 telecom fraud suspects and rescued multiple missing individuals during coordinated operations in Myawaddy. The Ministry of Public Security stated that joint enforcement actions will continue to dismantle cross-border cyber scam hubs in the region.",
     "category": "Other",
-    "search_query_en": "Mechrevo CES 2027 gaming laptop Nova Lake",
+    "search_query_en": "Myawaddy telecom fraud China Myanmar Thailand police",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/047/389.htm",
+    "source_url": "https://www.ithome.com/1/047/732.htm",
     "western_mentions": 0,
-    "verified_at": "04:55 UTC",
-    "verified_at_iso": "2026-12-25T04:55:54.094714+00:00"
+    "verified_at": "13:12 UTC",
+    "verified_at_iso": "2026-12-25T13:12:27.643169+00:00"
   },
   {
-    "title": "China's CVERC Captures New Worm Exploiting Microsoft .NET Framework Vulnerability",
-    "summary": "China's National Computer Virus Emergency Response Center has successfully intercepted a new worm virus exploiting the Microsoft .NET Framework remote code execution vulnerability (CVE-2026-142748). The worm scans for exposed Windows servers to deploy botnets, infostealers, or ransomware, posing widespread security risks.",
-    "category": "Other",
-    "search_query_en": "CVERC NemesIIS worm CVE-2026-142748 Microsoft .NET Framework",
+    "title": "CXMT Parent Changxin Technology Launches First Share Buyback Worth 500 Million Yuan",
+    "summary": "Changxin Technology has repurchased 13.52 million shares for approximately 500 million yuan in its first-ever buyback. The move follows a stellar Q3 financial report boasting 118.7 billion yuan in revenue and strong net profits.",
+    "category": "Semiconductors",
+    "search_query_en": "Changxin Technology share buyback CXMT",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/047/345.htm",
+    "source_url": "https://www.ithome.com/1/047/730.htm",
     "western_mentions": 0,
-    "verified_at": "04:55 UTC",
-    "verified_at_iso": "2026-12-25T04:55:54.094714+00:00"
+    "verified_at": "13:12 UTC",
+    "verified_at_iso": "2026-12-25T13:12:27.643169+00:00"
+  },
+  {
+    "title": "ByteDance's Douyin Cracks Down on Account Trading Ring, Police Arrest 38",
+    "summary": "Douyin has launched a major crackdown on black-market syndicates involved in illegal account registration, theft, and trading, working with police to arrest 38 suspects. The platform also disposed of over 30,000 illicit accounts and removed tens of thousands of pieces of related promotional content.",
+    "category": "Other",
+    "search_query_en": "Douyin account trading police arrest",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/047/727.htm",
+    "western_mentions": 0,
+    "verified_at": "13:12 UTC",
+    "verified_at_iso": "2026-12-25T13:12:27.643169+00:00"
+  },
+  {
+    "title": "Why Chinese Brands Ditched Quad-Curved Screens: Too Costly, Minimal UX Gains",
+    "summary": "Tech executive Wang Teng explains that domestic smartphone brands abandoned quad-curved displays primarily due to high costs and limited user experience improvements beyond visual aesthetics. Meanwhile, leaks suggest Apple is still exploring a quad-curved glass design for its anticipated iPhone 20 Pro.",
+    "category": "Other",
+    "search_query_en": "Wang Teng quad curved screen iPhone 20 Pro",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/047/726.htm",
+    "western_mentions": 0,
+    "verified_at": "13:12 UTC",
+    "verified_at_iso": "2026-12-25T13:12:27.643169+00:00"
   }
 ]
