@@ -1,46 +1,24 @@
 [
   {
-    "title": "Lisuan Tech Releases New GPU Driver with Major Game Fixes",
-    "summary": "Chinese GPU maker Lisuan Technology has released its v30.0.2260.1155 graphics driver for Windows, introducing fan silent mode, hardware encoding support for recording, and critical bug fixes for numerous games and applications. The update also addresses various system-level stability issues and performance optimizations across DirectX and Vulkan APIs.",
-    "category": "Semiconductors",
-    "search_query_en": "Lisuan Technology GPU driver v30.0.2260.1155",
+    "title": "Mechrevo Teases Next-Gen Flagship Gaming Laptop for CES 2027 with Integrated RGB Tail-Lighting",
+    "summary": "Chinese laptop maker Mechrevo has released teaser materials for its upcoming flagship gaming laptop ahead of CES 2027, highlighting a sleek chassis overhaul with integrated rear RGB lighting. The new machines are expected to feature next-generation mobile processors like Intel Nova Lake and AMD Medusa Point.",
+    "category": "Other",
+    "search_query_en": "Mechrevo CES 2027 gaming laptop Nova Lake",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/047/240.htm",
+    "source_url": "https://www.ithome.com/1/047/389.htm",
     "western_mentions": 0,
-    "verified_at": "22:33 UTC",
-    "verified_at_iso": "2026-12-24T22:33:39.787008+00:00"
+    "verified_at": "04:55 UTC",
+    "verified_at_iso": "2026-12-25T04:55:54.094714+00:00"
   },
   {
-    "title": "Man Investigated for Generating Fake 189km/h Elevated Road Racing Video with AI",
-    "summary": "Chinese police in Huai'an investigated a social media user who used artificial intelligence to fabricate and publish a video showing a car speeding at 189 km/h on an elevated expressway for online traffic. Authorities issued a serious reprimand after the creator promptly deleted the content before it caused widespread panic.",
-    "category": "AI",
-    "search_query_en": "Huai'an AI fake speeding video 189km/h",
+    "title": "China's CVERC Captures New Worm Exploiting Microsoft .NET Framework Vulnerability",
+    "summary": "China's National Computer Virus Emergency Response Center has successfully intercepted a new worm virus exploiting the Microsoft .NET Framework remote code execution vulnerability (CVE-2026-142748). The worm scans for exposed Windows servers to deploy botnets, infostealers, or ransomware, posing widespread security risks.",
+    "category": "Other",
+    "search_query_en": "CVERC NemesIIS worm CVE-2026-142748 Microsoft .NET Framework",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/047/239.htm",
+    "source_url": "https://www.ithome.com/1/047/345.htm",
     "western_mentions": 0,
-    "verified_at": "22:33 UTC",
-    "verified_at_iso": "2026-12-24T22:33:39.787008+00:00"
-  },
-  {
-    "title": "Huawei and Colossal-AI Unlock Full-Chain Training for World Models on Ascend",
-    "summary": "HPC-AI Technology and Huawei have integrated the Colossal-AI framework with Ascend hardware to deliver a full-stack physical AI and world model training solution. The setup achieves 1.48x the end-to-end efficiency of mainstream overseas platforms while cutting per-sample training costs by roughly 65 percent.",
-    "category": "AI",
-    "search_query_en": "Colossal-AI Huawei Ascend world model training",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/047/237.htm",
-    "western_mentions": 0,
-    "verified_at": "22:33 UTC",
-    "verified_at_iso": "2026-12-24T22:33:39.787008+00:00"
-  },
-  {
-    "title": "Lenovo Executive Rebuts AI 'Big Sleep' Theory: Lifelong Learning Is Our Final Skill",
-    "summary": "Lenovo Vice President Amu dismissed the trending notion that individuals and enterprises can simply wait out rapid AI advancements by sleeping through them. He emphasized that lifelong learning remains essential, warning that using AI solely for workforce reduction indicates a flawed corporate strategy.",
-    "category": "AI",
-    "search_query_en": "Lenovo Amu AI Big Sleep theory lifelong learning",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/047/236.htm",
-    "western_mentions": 0,
-    "verified_at": "22:33 UTC",
-    "verified_at_iso": "2026-12-24T22:33:39.787008+00:00"
+    "verified_at": "04:55 UTC",
+    "verified_at_iso": "2026-12-25T04:55:54.094714+00:00"
   }
 ]
