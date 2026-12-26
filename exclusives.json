@@ -1,13 +1,79 @@
 [
   {
-    "title": "China's First Private-Backed Nuclear Plant Completes Landmark Zero-Carbon Power Transaction",
-    "summary": "CGN Zhejiang San'ao Nuclear Power has finalized China's first wholesale zero-carbon power transaction for a nuclear project involving private capital. The electricity will be supplied to Geely's auto manufacturing facilities along with traceable zero-carbon power certificates.",
+    "title": "ASUS Launches 8GB a-Bean microSD Card with 100MB/s Read Speed for 25.9 Yuan",
+    "summary": "ASUS has expanded its a-Bean microSD card lineup with a new 8GB capacity option featuring a meteorite grey finish and priced at 25.9 yuan. The card supports 100MB/s read speeds, A1, V10, and U1 ratings, and comes with a three-year replacement warranty in mainland China.",
     "category": "Other",
-    "search_query_en": "CGN Zhejiang San'ao Nuclear Power Geely zero-carbon",
+    "search_query_en": "ASUS a-Bean microSD card 8GB",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/047/853.htm",
+    "source_url": "https://www.ithome.com/1/047/970.htm",
     "western_mentions": 0,
-    "verified_at": "04:53 UTC",
-    "verified_at_iso": "2026-12-26T04:53:33.481469+00:00"
+    "verified_at": "12:34 UTC",
+    "verified_at_iso": "2026-12-26T12:34:34.047426+00:00"
+  },
+  {
+    "title": "Great Wall Motors Pushes First OTA Update for New Tank 300 with Apple CarPlay and AI Voice",
+    "summary": "Great Wall Motors has rolled out its first OTA update for the new Tank 300, introducing Apple CarPlay, digital keys, and an advanced AI voice model. The update also brings optimized battery management and interface enhancements across multiple powertrain variants.",
+    "category": "EVs & Robotics",
+    "search_query_en": "Great Wall Tank 300 OTA Apple CarPlay AI",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/047/968.htm",
+    "western_mentions": 0,
+    "verified_at": "12:34 UTC",
+    "verified_at_iso": "2026-12-26T12:34:34.047426+00:00"
+  },
+  {
+    "title": "WeChat Releases HarmonyOS Version 8.0.25.33 Beta With Major Feature Upgrades",
+    "summary": "Tencent has rolled out the latest HarmonyOS native beta version of WeChat (8.0.25.33), bringing extensive new features including chat friend permissions, enhanced Channels integration, and UI alignments. The update marks continuous progress in adapting China's most popular messaging app to Huawei's independent operating system.",
+    "category": "Telecom",
+    "search_query_en": "WeChat HarmonyOS update 8.0.25.33",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/047/965.htm",
+    "western_mentions": 0,
+    "verified_at": "12:34 UTC",
+    "verified_at_iso": "2026-12-26T12:34:34.047426+00:00"
+  },
+  {
+    "title": "Xinjiang Tenglongling Mine Discovered to Hold 27.4 Tons of Gold",
+    "summary": "The Ministry of Natural Resources announced that the Tenglongling mining area in Xinjiang has proven gold reserves of 27.4 tons, upgrading the deposit from a small to a large-scale mine. This discovery is the result of 30 months of intensive exploration by the Shandong Gold Group.",
+    "category": "Other",
+    "search_query_en": "Tenglongling gold mine Xinjiang Shandong Gold",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/047/962.htm",
+    "western_mentions": 0,
+    "verified_at": "12:34 UTC",
+    "verified_at_iso": "2026-12-26T12:34:34.047426+00:00"
+  },
+  {
+    "title": "TCL Launches Q10N and Q10N Pro SQD-Mini LED TVs Starting at 7,999 RMB",
+    "summary": "TCL has officially released its Q10N and Q10N Pro series SQD-Mini LED TVs in China, featuring sizes ranging from 55 to 98 inches with prices spanning 7,999 to 31,499 RMB. The flagship models boast up to 10,000 nits of peak brightness, advanced local dimming zones, and professional audio tuning by Bang & Olufsen.",
+    "category": "Entertainment Tech",
+    "search_query_en": "TCL Q10N SQD-Mini LED TV",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/047/961.htm",
+    "western_mentions": 0,
+    "verified_at": "12:34 UTC",
+    "verified_at_iso": "2026-12-26T12:34:34.047426+00:00"
+  },
+  {
+    "title": "HiSilicon Opens Star闪 Mesh to Developers, Claiming Interference Drop to 1/8 of Traditional Tech",
+    "summary": "Shanghai HiSilicon officially opened its Star闪 (NearLink) Mesh technology to developers during its inaugural developer conference. The next-generation wireless spatial bus targets smart home and IoT connectivity issues by delivering unified networking, scheduling, and timing capabilities.",
+    "category": "Telecom",
+    "search_query_en": "HiSilicon Star闪 Mesh NearLink",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/047/953.htm",
+    "western_mentions": 0,
+    "verified_at": "12:34 UTC",
+    "verified_at_iso": "2026-12-26T12:34:34.047426+00:00"
+  },
+  {
+    "title": "China's Projector Market Faces Continued Decline with 2026 Shipments Projected to Drop 20.3%",
+    "summary": "Data from RUNTO shows that China's projector market is facing its fourth consecutive year of contraction, with 2026 shipments expected to fall to 4.43 million units. While traditional LED and bulb projectors experience significant declines, laser projection stands out as the only light source category to achieve market share growth.",
+    "category": "Entertainment Tech",
+    "search_query_en": "RUNTO China projector market 2026 shipments decline",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/047/952.htm",
+    "western_mentions": 0,
+    "verified_at": "12:34 UTC",
+    "verified_at_iso": "2026-12-26T12:34:34.047426+00:00"
   }
 ]
