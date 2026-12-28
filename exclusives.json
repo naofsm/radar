@@ -1,79 +1,35 @@
 [
   {
-    "title": "Lenovo's Moto Razr X Foldable Rumored to Support WeChat Tablet Mode While Closed",
-    "summary": "Lenovo is gearing up to launch its new Moto Razr X foldable phone on January 7, featuring a compact form factor designed for single-handed use. Leaks indicate that the device will cleverly support WeChat's tablet login mode even when the phone remains folded.",
-    "category": "Other",
-    "search_query_en": "Moto Razr X Lenovo WeChat foldable",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/048/399.htm",
-    "western_mentions": 0,
-    "verified_at": "05:05 UTC",
-    "verified_at_iso": "2026-12-28T05:05:44.936876+00:00"
-  },
-  {
-    "title": "Xiaomi 18 Max Leaked with Dual 200MP Cameras and Snapdragon Chip",
-    "summary": "Leaked industry details reveal an upcoming large-screen flagship from Xiaomi powered by a Snapdragon processor. The prototype features dual 200-megapixel sensors for its main and periscope cameras, with a tentative launch scheduled for the second quarter of 2027.",
-    "category": "Other",
-    "search_query_en": "Xiaomi 18 Max Snapdragon 8E6 dual 200MP",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/048/398.htm",
-    "western_mentions": 0,
-    "verified_at": "05:05 UTC",
-    "verified_at_iso": "2026-12-28T05:05:44.936876+00:00"
-  },
-  {
-    "title": "Guangdong CSRC Cracks Down on Unlicensed Financial Influencers for Illegal Stock Recommendations",
-    "summary": "The Guangdong Securities Regulatory Bureau has penalized two social media influencers for providing paid stock recommendations without proper qualifications. Platforms like Douyin, Xiaohongshu, and WeChat are also tightening regulations on financial marketing accounts.",
-    "category": "Other",
-    "search_query_en": "Guangdong CSRC financial influencers illegal stock recommendations",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/048/396.htm",
-    "western_mentions": 0,
-    "verified_at": "05:05 UTC",
-    "verified_at_iso": "2026-12-28T05:05:44.936876+00:00"
-  },
-  {
-    "title": "Xiaomi Launches Mijia Electric Cleaning Brush with Six Magnetic Heads for 89 Yuan",
-    "summary": "Xiaomi has introduced the Mijia Electric Cleaning Brush on its Youpin platform, priced at an affordable 89 yuan with crowdfunding set to begin on January 4. The device features smart pressure-sensing technology, six interchangeable magnetic heads, and an IPX7 waterproof rating.",
-    "category": "Other",
-    "search_query_en": "Xiaomi Mijia Electric Cleaning Brush",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/048/378.htm",
-    "western_mentions": 0,
-    "verified_at": "05:05 UTC",
-    "verified_at_iso": "2026-12-28T05:05:44.936876+00:00"
-  },
-  {
-    "title": "China Launches First 200 km/h Single-Track Passenger Railway",
-    "summary": "The Yinchuan-Bayanhot railway has officially opened as China's first single-track passenger railway designed for speeds of 200 km/h. This new line reduces travel time between Bayanhot and Yinchuan to under 50 minutes and boosts regional connectivity in western China.",
-    "category": "Other",
-    "search_query_en": "Yinchuan Bayanhot railway Yinba railway",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/048/366.htm",
-    "western_mentions": 0,
-    "verified_at": "05:05 UTC",
-    "verified_at_iso": "2026-12-28T05:05:44.936876+00:00"
-  },
-  {
-    "title": "JD's In-House Brand Launches Solid Gold Back Cases for iPhone Duo",
-    "summary": "JD Jingzao has released 99.99% pure gold back cases for the Apple iPhone Duo, marketed as a solid physical asset rather than just an accessory. Available in weights ranging from 10 to 100 grams, the luxury cases are priced between 8,639 and 81,199 yuan.",
-    "category": "Other",
-    "search_query_en": "JD Jingzao gold iPhone case iPhone Duo",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/048/362.htm",
-    "western_mentions": 0,
-    "verified_at": "05:05 UTC",
-    "verified_at_iso": "2026-12-28T05:05:44.936876+00:00"
-  },
-  {
-    "title": "Trojan targeting AI development environments discovered in China",
-    "summary": "Chinese authorities have discovered a sophisticated Trojan virus targeting Windows-based AI development environments. The malware uses CPU and GPU resources for cryptojacking while attempting to steal browser credentials and AI programming assistant data.",
+    "title": "Tencent Hunyuan Unveils Hypa to Bridge Digital AI and Robotics",
+    "summary": "Tencent's Hunyuan team has introduced Hypa, a physical world agent framework designed to extend general AI agents into robotics. By reusing digital agent architectures and leveraging the new Hy4-Hypa model, the system significantly improves task success rates while cutting operational costs.",
     "category": "AI",
-    "search_query_en": "AI development environment trojan cryptojacking China CVERC",
+    "search_query_en": "Tencent Hunyuan Hypa Hy4-Hypa",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/048/361.htm",
+    "source_url": "https://www.ithome.com/1/048/787.htm",
     "western_mentions": 0,
-    "verified_at": "05:05 UTC",
-    "verified_at_iso": "2026-12-28T05:05:44.936876+00:00"
+    "verified_at": "15:45 UTC",
+    "verified_at_iso": "2026-12-28T15:45:44.926994+00:00"
+  },
+  {
+    "title": "Songdian Previews 14-100mm F2.8-4.5 M4/3 Zoom Lens, Slated for 2027",
+    "summary": "Chinese camera brand Songdian showcased its upcoming 14-100mm F2.8-4.5 M4/3 mount zoom lens during its 20th-anniversary celebration. The compact optical lens, featuring a 7.1x optical zoom, is expected to launch commercially by 2027.",
+    "category": "Entertainment Tech",
+    "search_query_en": "Songdian 14-100mm M43 lens",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/048/786.htm",
+    "western_mentions": 0,
+    "verified_at": "15:45 UTC",
+    "verified_at_iso": "2026-12-28T15:45:44.926994+00:00"
+  },
+  {
+    "title": "TCOMAS Previews CES 2027 Lineup: Expanding Liquid Cooling and Entering RAM Coolers",
+    "summary": "PC hardware brand TCOMAS has announced its upcoming CES 2027 showcase, featuring advanced AIO liquid coolers like the curved OLED VELA and a new enterprise-grade BASE HPC cooler. The company is also expanding into memory module cooling for the first time with four distinct solutions, including piezoelectric solid-state and micro-liquid cooling options.",
+    "category": "Other",
+    "search_query_en": "TCOMAS CES 2027 VELA SYNC PURL",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/048/784.htm",
+    "western_mentions": 0,
+    "verified_at": "15:45 UTC",
+    "verified_at_iso": "2026-12-28T15:45:44.926994+00:00"
   }
 ]
