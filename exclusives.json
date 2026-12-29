@@ -1,24 +1,57 @@
 [
   {
-    "title": "DOOGEE to Unveil Wide-Screen Smartphone Series and AI Gadgets at CES 2027",
-    "summary": "Chinese rugged phone brand DOOGEE has announced its upcoming lineup for CES 2027, featuring a novel wide-screen smartphone series equipped with dual displays and Gemini AI. The brand will also showcase new portable tablets, the Blade30 rugged phone with an 8000mAh silicon battery, and an ultra-slim AI smartwatch.",
-    "category": "Other",
-    "search_query_en": "DOOGEE wide screen smartphone CES 2027",
+    "title": "Radxa Launches mcDuck Open-Source Bipedal Robot Development Kit for 2,499 RMB",
+    "summary": "Open-source hardware manufacturer Radxa has launched the mcDuck bipedal robot development kit featuring 15 degrees of freedom and a Rockchip RK3566 processor. The kit is priced at 2,499 RMB and provides full software source code and 3D printing models for reinforcement learning and robotics development.",
+    "category": "EVs & Robotics",
+    "search_query_en": "Radxa mcDuck bipedal robot kit",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/048/842.htm",
+    "source_url": "https://www.ithome.com/1/049/419.htm",
     "western_mentions": 0,
-    "verified_at": "01:32 UTC",
-    "verified_at_iso": "2026-12-29T01:32:35.430143+00:00"
+    "verified_at": "14:40 UTC",
+    "verified_at_iso": "2026-12-29T14:40:07.764395+00:00"
   },
   {
-    "title": "Huawei Teases FreeClip 2 Artisanal Edition Featuring Traditional Wood Inlay",
-    "summary": "Huawei executive He Gang has teased the upcoming FreeClip 2 Artisanal Edition, featuring a charging case crafted with traditional wood inlay techniques and intricate nested wooden pieces. The new open-ear earbuds also boast up to 38 hours of battery life and dedicated AI interaction capabilities.",
-    "category": "Entertainment Tech",
-    "search_query_en": "Huawei FreeClip 2 Artisanal Edition",
+    "title": "Huawei Mate X8 Receives HarmonyOS 7 Update Featuring Celia Companion AI",
+    "summary": "Huawei has rolled out the HarmonyOS 7.0.0.136 update for its Mate X8 foldable flagship. The new software introduces the Celia Companion AI, which provides context-aware features across various apps and screen content.",
+    "category": "AI",
+    "search_query_en": "Huawei Mate X8 HarmonyOS 7 Celia AI",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/048/831.htm",
+    "source_url": "https://www.ithome.com/1/049/417.htm",
     "western_mentions": 0,
-    "verified_at": "01:32 UTC",
-    "verified_at_iso": "2026-12-29T01:32:35.430143+00:00"
+    "verified_at": "14:40 UTC",
+    "verified_at_iso": "2026-12-29T14:40:07.764395+00:00"
+  },
+  {
+    "title": "AULA Launches Kunlun X5mini Electromagnetic Micro-Motion Mouse",
+    "summary": "AULA has officially released the Kunlun X5mini mouse featuring electromagnetic micro-motions and an ergonomic design tailored for small-to-medium hands. Priced at 379 RMB, it offers advanced features like a PAW3955 sensor and dual 8kHz polling rates.",
+    "category": "Other",
+    "search_query_en": "AULA Kunlun X5mini mouse",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/049/414.htm",
+    "western_mentions": 0,
+    "verified_at": "14:40 UTC",
+    "verified_at_iso": "2026-12-29T14:40:07.764395+00:00"
+  },
+  {
+    "title": "BYD Denza Z Sets Nurburgring Record with Chinese Driver",
+    "summary": "BYD's Denza Z electric supercar has conquered the Nurburgring with chief racing driver Lou Zhuoyi setting a record lap time of 6:59.415. The newly launched high-performance EV features a tri-motor setup boasting 1,605 horsepower and a top speed of 350 km/h.",
+    "category": "EVs & Robotics",
+    "search_query_en": "BYD Denza Z Nurburgring Lou Zhuoyi",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/049/412.htm",
+    "western_mentions": 0,
+    "verified_at": "14:40 UTC",
+    "verified_at_iso": "2026-12-29T14:40:07.764395+00:00"
+  },
+  {
+    "title": "GameSir Launches DNF-Themed Shadow 87 Aluminum Magnetic Switch Keyboard",
+    "summary": "GameSir has released a DNF-themed collaborative version of its Shadow 87 full-aluminum magnetic switch keyboard priced at 799 yuan. The keyboard features high-performance 8kHz polling, Kailh Black Jade Aurora switches, and distinctive Berserker-themed design details.",
+    "category": "Entertainment Tech",
+    "search_query_en": "GameSir DNF Shadow 87 magnetic keyboard",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/049/411.htm",
+    "western_mentions": 0,
+    "verified_at": "14:40 UTC",
+    "verified_at_iso": "2026-12-29T14:40:07.764395+00:00"
   }
 ]
