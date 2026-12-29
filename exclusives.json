@@ -1,35 +1,24 @@
 [
   {
-    "title": "Tencent Hunyuan Unveils Hypa to Bridge Digital AI and Robotics",
-    "summary": "Tencent's Hunyuan team has introduced Hypa, a physical world agent framework designed to extend general AI agents into robotics. By reusing digital agent architectures and leveraging the new Hy4-Hypa model, the system significantly improves task success rates while cutting operational costs.",
-    "category": "AI",
-    "search_query_en": "Tencent Hunyuan Hypa Hy4-Hypa",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/048/787.htm",
-    "western_mentions": 0,
-    "verified_at": "15:45 UTC",
-    "verified_at_iso": "2026-12-28T15:45:44.926994+00:00"
-  },
-  {
-    "title": "Songdian Previews 14-100mm F2.8-4.5 M4/3 Zoom Lens, Slated for 2027",
-    "summary": "Chinese camera brand Songdian showcased its upcoming 14-100mm F2.8-4.5 M4/3 mount zoom lens during its 20th-anniversary celebration. The compact optical lens, featuring a 7.1x optical zoom, is expected to launch commercially by 2027.",
-    "category": "Entertainment Tech",
-    "search_query_en": "Songdian 14-100mm M43 lens",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/048/786.htm",
-    "western_mentions": 0,
-    "verified_at": "15:45 UTC",
-    "verified_at_iso": "2026-12-28T15:45:44.926994+00:00"
-  },
-  {
-    "title": "TCOMAS Previews CES 2027 Lineup: Expanding Liquid Cooling and Entering RAM Coolers",
-    "summary": "PC hardware brand TCOMAS has announced its upcoming CES 2027 showcase, featuring advanced AIO liquid coolers like the curved OLED VELA and a new enterprise-grade BASE HPC cooler. The company is also expanding into memory module cooling for the first time with four distinct solutions, including piezoelectric solid-state and micro-liquid cooling options.",
+    "title": "DOOGEE to Unveil Wide-Screen Smartphone Series and AI Gadgets at CES 2027",
+    "summary": "Chinese rugged phone brand DOOGEE has announced its upcoming lineup for CES 2027, featuring a novel wide-screen smartphone series equipped with dual displays and Gemini AI. The brand will also showcase new portable tablets, the Blade30 rugged phone with an 8000mAh silicon battery, and an ultra-slim AI smartwatch.",
     "category": "Other",
-    "search_query_en": "TCOMAS CES 2027 VELA SYNC PURL",
+    "search_query_en": "DOOGEE wide screen smartphone CES 2027",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/048/784.htm",
+    "source_url": "https://www.ithome.com/1/048/842.htm",
     "western_mentions": 0,
-    "verified_at": "15:45 UTC",
-    "verified_at_iso": "2026-12-28T15:45:44.926994+00:00"
+    "verified_at": "01:32 UTC",
+    "verified_at_iso": "2026-12-29T01:32:35.430143+00:00"
+  },
+  {
+    "title": "Huawei Teases FreeClip 2 Artisanal Edition Featuring Traditional Wood Inlay",
+    "summary": "Huawei executive He Gang has teased the upcoming FreeClip 2 Artisanal Edition, featuring a charging case crafted with traditional wood inlay techniques and intricate nested wooden pieces. The new open-ear earbuds also boast up to 38 hours of battery life and dedicated AI interaction capabilities.",
+    "category": "Entertainment Tech",
+    "search_query_en": "Huawei FreeClip 2 Artisanal Edition",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/048/831.htm",
+    "western_mentions": 0,
+    "verified_at": "01:32 UTC",
+    "verified_at_iso": "2026-12-29T01:32:35.430143+00:00"
   }
 ]
