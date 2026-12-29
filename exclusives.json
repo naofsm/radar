@@ -1,57 +1,46 @@
 [
   {
-    "title": "Radxa Launches mcDuck Open-Source Bipedal Robot Development Kit for 2,499 RMB",
-    "summary": "Open-source hardware manufacturer Radxa has launched the mcDuck bipedal robot development kit featuring 15 degrees of freedom and a Rockchip RK3566 processor. The kit is priced at 2,499 RMB and provides full software source code and 3D printing models for reinforcement learning and robotics development.",
-    "category": "EVs & Robotics",
-    "search_query_en": "Radxa mcDuck bipedal robot kit",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/049/419.htm",
-    "western_mentions": 0,
-    "verified_at": "14:40 UTC",
-    "verified_at_iso": "2026-12-29T14:40:07.764395+00:00"
-  },
-  {
-    "title": "Huawei Mate X8 Receives HarmonyOS 7 Update Featuring Celia Companion AI",
-    "summary": "Huawei has rolled out the HarmonyOS 7.0.0.136 update for its Mate X8 foldable flagship. The new software introduces the Celia Companion AI, which provides context-aware features across various apps and screen content.",
-    "category": "AI",
-    "search_query_en": "Huawei Mate X8 HarmonyOS 7 Celia AI",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/049/417.htm",
-    "western_mentions": 0,
-    "verified_at": "14:40 UTC",
-    "verified_at_iso": "2026-12-29T14:40:07.764395+00:00"
-  },
-  {
-    "title": "AULA Launches Kunlun X5mini Electromagnetic Micro-Motion Mouse",
-    "summary": "AULA has officially released the Kunlun X5mini mouse featuring electromagnetic micro-motions and an ergonomic design tailored for small-to-medium hands. Priced at 379 RMB, it offers advanced features like a PAW3955 sensor and dual 8kHz polling rates.",
+    "title": "Second-Hand Laptop Buyer Extorts Seller Using Recovered Private Data",
+    "summary": "A buyer in Qingdao used data recovery software to retrieve private photos and chat logs from a second-hand laptop that had been factory-reset. The buyer then attempted to extort the seller into a sexual encounter and was subsequently sentenced to nine months in prison with a one-year probation for attempted rape.",
     "category": "Other",
-    "search_query_en": "AULA Kunlun X5mini mouse",
+    "search_query_en": "Qingdao second hand laptop data recovery extortion",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/049/414.htm",
+    "source_url": "https://www.ithome.com/1/049/441.htm",
     "western_mentions": 0,
-    "verified_at": "14:40 UTC",
-    "verified_at_iso": "2026-12-29T14:40:07.764395+00:00"
+    "verified_at": "23:11 UTC",
+    "verified_at_iso": "2026-12-29T23:11:42.613993+00:00"
   },
   {
-    "title": "BYD Denza Z Sets Nurburgring Record with Chinese Driver",
-    "summary": "BYD's Denza Z electric supercar has conquered the Nurburgring with chief racing driver Lou Zhuoyi setting a record lap time of 6:59.415. The newly launched high-performance EV features a tri-motor setup boasting 1,605 horsepower and a top speed of 350 km/h.",
+    "title": "Huawei rolls out HarmonyOS update with AI shortcut bar and cross-device syncing for older tablets",
+    "summary": "Huawei has begun rolling out the HarmonyOS 7.0.0.130 update for older tablets like the MatePad Pro 13.2. The update introduces a new AI shortcut bar, enhanced cross-device synchronization, and improved multi-screen collaboration features.",
+    "category": "AI",
+    "search_query_en": "Huawei MatePad Pro HarmonyOS AI shortcut bar",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/049/437.htm",
+    "western_mentions": 0,
+    "verified_at": "23:11 UTC",
+    "verified_at_iso": "2026-12-29T23:11:42.613993+00:00"
+  },
+  {
+    "title": "Xiaomi's Next Foldable to Double Down on Proprietary Chips",
+    "summary": "Xiaomi's upcoming foldable smartphone is confirmed to rely exclusively on its proprietary Xuanjie flagship chips rather than Qualcomm Snapdragon processors. Industry insiders emphasize that this decision reflects the device's status as the company's highest-end product line.",
+    "category": "Semiconductors",
+    "search_query_en": "Xiaomi foldable Xuanjie chip Snapdragon",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/049/436.htm",
+    "western_mentions": 0,
+    "verified_at": "23:11 UTC",
+    "verified_at_iso": "2026-12-29T23:11:42.613993+00:00"
+  },
+  {
+    "title": "Zeroth Robot Ships World's First 5,000 Consumer Humanoids",
+    "summary": "Chinese robotics firm Zeroth Robot has completed the mass production and delivery of 5,000 units of its M1 consumer humanoid. The company also opened its automated manufacturing plant to the public, marking a major milestone for commercial humanoid robotics.",
     "category": "EVs & Robotics",
-    "search_query_en": "BYD Denza Z Nurburgring Lou Zhuoyi",
+    "search_query_en": "Zeroth Robot M1 humanoid",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/049/412.htm",
+    "source_url": "https://www.ithome.com/1/049/430.htm",
     "western_mentions": 0,
-    "verified_at": "14:40 UTC",
-    "verified_at_iso": "2026-12-29T14:40:07.764395+00:00"
-  },
-  {
-    "title": "GameSir Launches DNF-Themed Shadow 87 Aluminum Magnetic Switch Keyboard",
-    "summary": "GameSir has released a DNF-themed collaborative version of its Shadow 87 full-aluminum magnetic switch keyboard priced at 799 yuan. The keyboard features high-performance 8kHz polling, Kailh Black Jade Aurora switches, and distinctive Berserker-themed design details.",
-    "category": "Entertainment Tech",
-    "search_query_en": "GameSir DNF Shadow 87 magnetic keyboard",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/049/411.htm",
-    "western_mentions": 0,
-    "verified_at": "14:40 UTC",
-    "verified_at_iso": "2026-12-29T14:40:07.764395+00:00"
+    "verified_at": "23:11 UTC",
+    "verified_at_iso": "2026-12-29T23:11:42.613993+00:00"
   }
 ]
