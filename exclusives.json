@@ -1,35 +1,57 @@
 [
   {
-    "title": "Longsys Subsidiary Deminli Launches PCIe Gen6 Enterprise SSDs with 28GB/s Speeds",
-    "summary": "Deminli has officially released two new PCIe Gen6 enterprise solid-state drives designed for AI training, cloud computing, and high-density servers. The flagship TE619A model delivers sequential read speeds up to 28GB/s and doubles the random read performance of previous PCIe Gen5 generations.",
-    "category": "Semiconductors",
-    "search_query_en": "Deminli PCIe Gen6 eSSD TE619A TE61AA",
+    "title": "Shanghai Airports Launch Dual Check-In Centers for Seamless Transfers",
+    "summary": "Shanghai airports have launched a mutual check-in center at Hongqiao Airport, enabling passengers to complete boarding and luggage drop for Pudong Airport flights in advance. This upgrade establishes a two-way cross-airport service, eliminating the hassle of carrying luggage between the city's two major aviation hubs.",
+    "category": "Other",
+    "search_query_en": "Shanghai Airport Hongqiao Pudong check-in center",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/049/660.htm",
+    "source_url": "https://www.ithome.com/1/050/028.htm",
     "western_mentions": 0,
-    "verified_at": "05:18 UTC",
-    "verified_at_iso": "2026-12-30T05:18:40.901833+00:00"
+    "verified_at": "13:47 UTC",
+    "verified_at_iso": "2026-12-30T13:47:05.444118+00:00"
   },
   {
-    "title": "Alibaba's Qwen-Audio-4-TTS Claims Double Crown on Artificial Analysis Leaderboard",
-    "summary": "Alibaba has released its new Qwen-Audio-4 model series, featuring real-time interaction, TTS, and ASR capabilities partially trained on its in-house T-Head Zhenwu 810 chip. The Qwen-Audio-4-TTS model has captured the global number-one spots for both speech synthesis and voice cloning on the Artificial Analysis benchmark.",
-    "category": "AI",
-    "search_query_en": "Alibaba Qwen-Audio-4-TTS Artificial Analysis T-Head Zhenwu",
+    "title": "China Sets Mandatory Data Wiping Standards for Used Electronics",
+    "summary": "China's State Administration for Market Regulation has announced that a mandatory national standard for electronic product data wiping will take effect on January 1, 2027. The regulation aims to protect consumer privacy, standardize the secondary electronics market, and enforce strict data deletion responsibilities for manufacturers and recyclers.",
+    "category": "Other",
+    "search_query_en": "China electronic data wiping mandatory standard GB 46864-2025",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/049/656.htm",
+    "source_url": "https://www.ithome.com/1/050/024.htm",
     "western_mentions": 0,
-    "verified_at": "05:18 UTC",
-    "verified_at_iso": "2026-12-30T05:18:40.901833+00:00"
+    "verified_at": "13:47 UTC",
+    "verified_at_iso": "2026-12-30T13:47:05.444118+00:00"
   },
   {
-    "title": "Arknights: Endfield Partners with Moondrop for Themed Earbuds",
-    "summary": "Hypergryph's upcoming game Arknights: Endfield has announced a collaboration with audio brand Moondrop for custom-themed open-ear wireless earbuds. The limited-edition audio device features in-game terminal designs, carbon fiber drivers, and exclusive voice prompts.",
+    "title": "Honor Play 90 Pro Debuts with Massive 8300mAh Battery and Snapdragon 4 Gen 4",
+    "summary": "Honor has officially listed the Play 90 Pro smartphone in China, featuring a massive 8300mAh battery and a 120Hz LCD display. Powered by the Snapdragon 4 Gen 4 processor, the device starts at 2,599 yuan for the 6GB+256GB variant.",
+    "category": "Other",
+    "search_query_en": "Honor Play 90 Pro 8300mAh Snapdragon 4 Gen 4",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/050/022.htm",
+    "western_mentions": 0,
+    "verified_at": "13:47 UTC",
+    "verified_at_iso": "2026-12-30T13:47:05.444118+00:00"
+  },
+  {
+    "title": "Huawei HarmonyOS 7 Tablet Keyboard and Mouse Sharing Upgraded for Phone Synergy",
+    "summary": "Huawei has announced a major upgrade to the keyboard and mouse sharing feature in HarmonyOS 7, enabling seamless cursor navigation, cross-device content dragging, and shared input between tablets and smartphones. Users can now control both devices with a single keyboard and mouse set after logging into the same Huawei account.",
+    "category": "Telecom",
+    "search_query_en": "Huawei HarmonyOS 7 tablet keyboard mouse sharing",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/050/021.htm",
+    "western_mentions": 0,
+    "verified_at": "13:47 UTC",
+    "verified_at_iso": "2026-12-30T13:47:05.444118+00:00"
+  },
+  {
+    "title": "Thunderobot Teases ZERO Air 15 Racing Edition Gaming Laptop for CES 2027",
+    "summary": "Chinese hardware maker Thunderobot has announced a racing-themed edition of its ZERO Air 15 thin-and-light gaming laptop, slated for exhibition at CES 2027. The device features a striking white finish with red and black racing stripes, packing high-end performance into a lightweight 1.54kg magnesium alloy chassis.",
     "category": "Entertainment Tech",
-    "search_query_en": "Arknights Endfield Moondrop earbuds",
+    "search_query_en": "Thunderobot ZERO Air 15 CES 2027",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/049/654.htm",
+    "source_url": "https://www.ithome.com/1/050/020.htm",
     "western_mentions": 0,
-    "verified_at": "05:18 UTC",
-    "verified_at_iso": "2026-12-30T05:18:40.901833+00:00"
+    "verified_at": "13:47 UTC",
+    "verified_at_iso": "2026-12-30T13:47:05.444118+00:00"
   }
 ]
