@@ -1,46 +1,35 @@
 [
   {
-    "title": "Second-Hand Laptop Buyer Extorts Seller Using Recovered Private Data",
-    "summary": "A buyer in Qingdao used data recovery software to retrieve private photos and chat logs from a second-hand laptop that had been factory-reset. The buyer then attempted to extort the seller into a sexual encounter and was subsequently sentenced to nine months in prison with a one-year probation for attempted rape.",
-    "category": "Other",
-    "search_query_en": "Qingdao second hand laptop data recovery extortion",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/049/441.htm",
-    "western_mentions": 0,
-    "verified_at": "23:11 UTC",
-    "verified_at_iso": "2026-12-29T23:11:42.613993+00:00"
-  },
-  {
-    "title": "Huawei rolls out HarmonyOS update with AI shortcut bar and cross-device syncing for older tablets",
-    "summary": "Huawei has begun rolling out the HarmonyOS 7.0.0.130 update for older tablets like the MatePad Pro 13.2. The update introduces a new AI shortcut bar, enhanced cross-device synchronization, and improved multi-screen collaboration features.",
-    "category": "AI",
-    "search_query_en": "Huawei MatePad Pro HarmonyOS AI shortcut bar",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/049/437.htm",
-    "western_mentions": 0,
-    "verified_at": "23:11 UTC",
-    "verified_at_iso": "2026-12-29T23:11:42.613993+00:00"
-  },
-  {
-    "title": "Xiaomi's Next Foldable to Double Down on Proprietary Chips",
-    "summary": "Xiaomi's upcoming foldable smartphone is confirmed to rely exclusively on its proprietary Xuanjie flagship chips rather than Qualcomm Snapdragon processors. Industry insiders emphasize that this decision reflects the device's status as the company's highest-end product line.",
+    "title": "Longsys Subsidiary Deminli Launches PCIe Gen6 Enterprise SSDs with 28GB/s Speeds",
+    "summary": "Deminli has officially released two new PCIe Gen6 enterprise solid-state drives designed for AI training, cloud computing, and high-density servers. The flagship TE619A model delivers sequential read speeds up to 28GB/s and doubles the random read performance of previous PCIe Gen5 generations.",
     "category": "Semiconductors",
-    "search_query_en": "Xiaomi foldable Xuanjie chip Snapdragon",
+    "search_query_en": "Deminli PCIe Gen6 eSSD TE619A TE61AA",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/049/436.htm",
+    "source_url": "https://www.ithome.com/1/049/660.htm",
     "western_mentions": 0,
-    "verified_at": "23:11 UTC",
-    "verified_at_iso": "2026-12-29T23:11:42.613993+00:00"
+    "verified_at": "05:18 UTC",
+    "verified_at_iso": "2026-12-30T05:18:40.901833+00:00"
   },
   {
-    "title": "Zeroth Robot Ships World's First 5,000 Consumer Humanoids",
-    "summary": "Chinese robotics firm Zeroth Robot has completed the mass production and delivery of 5,000 units of its M1 consumer humanoid. The company also opened its automated manufacturing plant to the public, marking a major milestone for commercial humanoid robotics.",
-    "category": "EVs & Robotics",
-    "search_query_en": "Zeroth Robot M1 humanoid",
+    "title": "Alibaba's Qwen-Audio-4-TTS Claims Double Crown on Artificial Analysis Leaderboard",
+    "summary": "Alibaba has released its new Qwen-Audio-4 model series, featuring real-time interaction, TTS, and ASR capabilities partially trained on its in-house T-Head Zhenwu 810 chip. The Qwen-Audio-4-TTS model has captured the global number-one spots for both speech synthesis and voice cloning on the Artificial Analysis benchmark.",
+    "category": "AI",
+    "search_query_en": "Alibaba Qwen-Audio-4-TTS Artificial Analysis T-Head Zhenwu",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/049/430.htm",
+    "source_url": "https://www.ithome.com/1/049/656.htm",
     "western_mentions": 0,
-    "verified_at": "23:11 UTC",
-    "verified_at_iso": "2026-12-29T23:11:42.613993+00:00"
+    "verified_at": "05:18 UTC",
+    "verified_at_iso": "2026-12-30T05:18:40.901833+00:00"
+  },
+  {
+    "title": "Arknights: Endfield Partners with Moondrop for Themed Earbuds",
+    "summary": "Hypergryph's upcoming game Arknights: Endfield has announced a collaboration with audio brand Moondrop for custom-themed open-ear wireless earbuds. The limited-edition audio device features in-game terminal designs, carbon fiber drivers, and exclusive voice prompts.",
+    "category": "Entertainment Tech",
+    "search_query_en": "Arknights Endfield Moondrop earbuds",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/049/654.htm",
+    "western_mentions": 0,
+    "verified_at": "05:18 UTC",
+    "verified_at_iso": "2026-12-30T05:18:40.901833+00:00"
   }
 ]
