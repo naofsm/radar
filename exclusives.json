@@ -1,57 +1,24 @@
 [
   {
-    "title": "Shanghai Airports Launch Dual Check-In Centers for Seamless Transfers",
-    "summary": "Shanghai airports have launched a mutual check-in center at Hongqiao Airport, enabling passengers to complete boarding and luggage drop for Pudong Airport flights in advance. This upgrade establishes a two-way cross-airport service, eliminating the hassle of carrying luggage between the city's two major aviation hubs.",
-    "category": "Other",
-    "search_query_en": "Shanghai Airport Hongqiao Pudong check-in center",
+    "title": "Li Auto Spin-off Machxin Secures Additional 200 Million Yuan Investment",
+    "summary": "Hangzhou Jingtao has exercised a portion of its subscription rights to invest 200 million yuan in Li Auto's chip and domain controller subsidiary, Machxin. Following this transaction, Machxin is no longer a wholly-owned subsidiary of Li Auto, though its financial results will remain consolidated.",
+    "category": "EVs & Robotics",
+    "search_query_en": "Li Auto Machxin investment chip",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/028.htm",
+    "source_url": "https://www.ithome.com/1/050/072.htm",
     "western_mentions": 0,
-    "verified_at": "13:47 UTC",
-    "verified_at_iso": "2026-12-30T13:47:05.444118+00:00"
+    "verified_at": "23:55 UTC",
+    "verified_at_iso": "2026-12-30T23:55:50.780937+00:00"
   },
   {
-    "title": "China Sets Mandatory Data Wiping Standards for Used Electronics",
-    "summary": "China's State Administration for Market Regulation has announced that a mandatory national standard for electronic product data wiping will take effect on January 1, 2027. The regulation aims to protect consumer privacy, standardize the secondary electronics market, and enforce strict data deletion responsibilities for manufacturers and recyclers.",
-    "category": "Other",
-    "search_query_en": "China electronic data wiping mandatory standard GB 46864-2025",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/024.htm",
-    "western_mentions": 0,
-    "verified_at": "13:47 UTC",
-    "verified_at_iso": "2026-12-30T13:47:05.444118+00:00"
-  },
-  {
-    "title": "Honor Play 90 Pro Debuts with Massive 8300mAh Battery and Snapdragon 4 Gen 4",
-    "summary": "Honor has officially listed the Play 90 Pro smartphone in China, featuring a massive 8300mAh battery and a 120Hz LCD display. Powered by the Snapdragon 4 Gen 4 processor, the device starts at 2,599 yuan for the 6GB+256GB variant.",
-    "category": "Other",
-    "search_query_en": "Honor Play 90 Pro 8300mAh Snapdragon 4 Gen 4",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/022.htm",
-    "western_mentions": 0,
-    "verified_at": "13:47 UTC",
-    "verified_at_iso": "2026-12-30T13:47:05.444118+00:00"
-  },
-  {
-    "title": "Huawei HarmonyOS 7 Tablet Keyboard and Mouse Sharing Upgraded for Phone Synergy",
-    "summary": "Huawei has announced a major upgrade to the keyboard and mouse sharing feature in HarmonyOS 7, enabling seamless cursor navigation, cross-device content dragging, and shared input between tablets and smartphones. Users can now control both devices with a single keyboard and mouse set after logging into the same Huawei account.",
+    "title": "China's Mobile Internet Traffic Soars 16.7% in First 11 Months",
+    "summary": "China's Ministry of Industry and Information Technology reported that mobile internet traffic reached 418.7 billion GB in the first eleven months, marking a 16.7% year-on-year increase. Meanwhile, 5G mobile phone users climbed to 1.33 billion, accounting for 71.8% of total mobile phone users.",
     "category": "Telecom",
-    "search_query_en": "Huawei HarmonyOS 7 tablet keyboard mouse sharing",
+    "search_query_en": "China mobile internet traffic MIIT 5G users",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/021.htm",
+    "source_url": "https://www.ithome.com/1/050/063.htm",
     "western_mentions": 0,
-    "verified_at": "13:47 UTC",
-    "verified_at_iso": "2026-12-30T13:47:05.444118+00:00"
-  },
-  {
-    "title": "Thunderobot Teases ZERO Air 15 Racing Edition Gaming Laptop for CES 2027",
-    "summary": "Chinese hardware maker Thunderobot has announced a racing-themed edition of its ZERO Air 15 thin-and-light gaming laptop, slated for exhibition at CES 2027. The device features a striking white finish with red and black racing stripes, packing high-end performance into a lightweight 1.54kg magnesium alloy chassis.",
-    "category": "Entertainment Tech",
-    "search_query_en": "Thunderobot ZERO Air 15 CES 2027",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/020.htm",
-    "western_mentions": 0,
-    "verified_at": "13:47 UTC",
-    "verified_at_iso": "2026-12-30T13:47:05.444118+00:00"
+    "verified_at": "23:55 UTC",
+    "verified_at_iso": "2026-12-30T23:55:50.780937+00:00"
   }
 ]
