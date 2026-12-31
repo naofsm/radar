@@ -1,79 +1,35 @@
 [
   {
-    "title": "SAIC's MG Brand Crosses 1.11 Million Global Sales in 2026, Announces ICE Vehicle Phase-Out in China",
-    "summary": "SAIC announced that its MG brand achieved over 1.11 million in global cumulative sales for 2026. Furthermore, the brand reaffirmed its strategic shift to go all-in on new energy, confirming the halt of internal combustion engine vehicle production in the Chinese mainland starting January 1, 2027.",
-    "category": "EVs & Robotics",
-    "search_query_en": "SAIC MG 2026 global sales ICE phase out",
+    "title": "Huawei Atlas 650E Accelerates DeepSeek-V4.1-Flash Inference to Over 5,000 Tokens/s",
+    "summary": "Huawei has announced that its Atlas 650E hardware, combined with the DeepInfer operator library and vLLM-Ascend, has successfully optimized DeepSeek-V4.1-Flash inference. The setup achieves a single-card decoding throughput exceeding 5,000 tokens/s with an average per-token latency as low as 8.1 milliseconds in 128K context tests.",
+    "category": "AI",
+    "search_query_en": "Huawei Atlas 650E DeepSeek-V4.1-Flash vLLM-Ascend",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/655.htm",
+    "source_url": "https://www.ithome.com/1/050/668.htm",
     "western_mentions": 0,
-    "verified_at": "13:59 UTC",
-    "verified_at_iso": "2026-12-31T13:59:00.686971+00:00"
+    "verified_at": "23:14 UTC",
+    "verified_at_iso": "2026-12-31T23:14:14.827326+00:00"
   },
   {
-    "title": "China Tightens Regulations on Smart Wearables with New Access Licensing",
-    "summary": "China's Ministry of Industry and Information Technology has issued a new directive to strengthen telecom network access management for smart wearables. The regulation mandates telecom licenses, AI agent risk assessments, and strict sales controls starting late 2027.",
-    "category": "Telecom",
-    "search_query_en": "MIIT smart wearables network access license China",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/653.htm",
-    "western_mentions": 0,
-    "verified_at": "13:59 UTC",
-    "verified_at_iso": "2026-12-31T13:59:00.686971+00:00"
-  },
-  {
-    "title": "China's AI Hardware Exports Surge, Driven by 100x Jump in High-End Optical Modules",
-    "summary": "Chinese exports of AI computing hardware have become a new growth engine for foreign trade in 2026, with high-end optical modules, integrated circuits, and liquid cooling equipment seeing explosive international demand. Leading manufacturers report that overseas sales of 800G and above optical modules have skyrocketed over 100-fold compared to the previous year.",
-    "category": "Semiconductors",
-    "search_query_en": "China optical modules exports 2026, Huagong Tech 800G optical modules",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/652.htm",
-    "western_mentions": 0,
-    "verified_at": "13:59 UTC",
-    "verified_at_iso": "2026-12-31T13:59:00.686971+00:00"
-  },
-  {
-    "title": "Sharge Launches Mini3 Power Bank Compliant with 2027 New National Standard",
-    "summary": "Sharge has introduced its first portable power bank compliant with the upcoming 2027 mandatory Chinese national standard. Priced at 199 yuan, the mini3 lipstick-style power bank features a 4400mAh capacity and supports 22.5W fast charging.",
+    "title": "Shanghai Regulators Summon 10 Ride-Hailing Platforms Over Pricing and Commissions Ahead of New Year",
+    "summary": "Shanghai transport authorities have summoned major ride-hailing and aggregation platforms including Didi, Xiangdao, and T3 to enforce stricter regulations on pricing, commissions, and fee transparency. The meeting also outlined holiday transport guarantees and emergency response measures ahead of the New Year and Spring Festival travel rush.",
     "category": "Other",
-    "search_query_en": "Sharge mini3 power bank 2027 standard",
+    "search_query_en": "Shanghai ride-hailing Didi T3 CaoCao regulation",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/650.htm",
+    "source_url": "https://www.ithome.com/1/050/667.htm",
     "western_mentions": 0,
-    "verified_at": "13:59 UTC",
-    "verified_at_iso": "2026-12-31T13:59:00.686971+00:00"
+    "verified_at": "23:14 UTC",
+    "verified_at_iso": "2026-12-31T23:14:14.827326+00:00"
   },
   {
-    "title": "Yuantong Express Apologizes After Sender Name Mistakenly Changed to 'Urn'",
-    "summary": "Chinese courier company Yuantong Express has apologized in person to a customer whose sender name was maliciously changed to 'Urn' on the shipping label. The company stated that the courier can modify backend and label names, and an investigation into the incident is currently underway.",
+    "title": "BaoFoo Payment Fined 26 Million Yuan by PBoC for Compliance Violations",
+    "summary": "The Shanghai branch of the People's Bank of China has fined BaoFoo Payment over 26 million yuan for illegally opening payment accounts and failing to monitor special merchants. This regulatory penalty follows the recent suspension of the company's payment license renewal application.",
     "category": "Other",
-    "search_query_en": "Yuantong Express urn sender name",
+    "search_query_en": "BaoFoo Payment PBoC fine 26 million yuan",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/649.htm",
+    "source_url": "https://www.ithome.com/1/050/662.htm",
     "western_mentions": 0,
-    "verified_at": "13:59 UTC",
-    "verified_at_iso": "2026-12-31T13:59:00.686971+00:00"
-  },
-  {
-    "title": "China's C909 and C919 Commercial Aircraft Surpass 50 Million Passenger Milestone",
-    "summary": "China's homegrown C909 and C919 commercial aircraft have cumulatively carried over 50 million passengers, marking a major milestone for the nation's aviation industry. The milestone comes as the C919 expands into international routes and introduces in-flight satellite Wi-Fi capabilities.",
-    "category": "Other",
-    "search_query_en": "COMAC C919 C909 50 million passengers",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/648.htm",
-    "western_mentions": 0,
-    "verified_at": "13:59 UTC",
-    "verified_at_iso": "2026-12-31T13:59:00.686971+00:00"
-  },
-  {
-    "title": "QQ HarmonyOS App Rolls Out Version 9.3.3 Beta with New Customization Features",
-    "summary": "Tencent has released the 9.3.3 invitation-only beta update for the QQ HarmonyOS app on Huawei's App Gallery. The new version brings several functional enhancements, including custom phone model displays in QQ Zone and collaborative file transfer modes.",
-    "category": "Telecom",
-    "search_query_en": "QQ HarmonyOS app version 9.3.3 Tencent Huawei",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/647.htm",
-    "western_mentions": 0,
-    "verified_at": "13:59 UTC",
-    "verified_at_iso": "2026-12-31T13:59:00.686971+00:00"
+    "verified_at": "23:14 UTC",
+    "verified_at_iso": "2026-12-31T23:14:14.827326+00:00"
   }
 ]
