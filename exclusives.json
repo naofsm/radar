@@ -1,68 +1,79 @@
 [
   {
-    "title": "Maxsun Launches MS-iCraft Z890 Vertex PRO Motherboard for 2,199 Yuan",
-    "summary": "Maxsun has officially released its MS-iCraft Z890 Vertex PRO motherboard, featuring upgraded overclocking tools like an independent clock generator and dedicated shortcut buttons. Priced at 2,199 yuan, this 8-layer PCB motherboard supports high-speed DDR5 memory up to 9200MT/s and Wi-Fi 7.",
-    "category": "Semiconductors",
-    "search_query_en": "Maxsun MS-iCraft Z890 Vertex PRO motherboard",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/228.htm",
-    "western_mentions": 0,
-    "verified_at": "05:21 UTC",
-    "verified_at_iso": "2026-12-31T05:21:22.223725+00:00"
-  },
-  {
-    "title": "Honor Teases World's First ARRI Cinematic Foldable for MWC 2027",
-    "summary": "Honor CEO Li Jian announced that the brand's first foldable smartphone featuring ARRI cinematic imaging, along with a new imaging product, will debut at MWC 2027. The device is expected to pack a 2nm Snapdragon chip and a massive battery exceeding 7000mAh.",
-    "category": "Entertainment Tech",
-    "search_query_en": "Honor ARRI foldable MWC 2027 Li Jian",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/226.htm",
-    "western_mentions": 0,
-    "verified_at": "05:21 UTC",
-    "verified_at_iso": "2026-12-31T05:21:22.223725+00:00"
-  },
-  {
-    "title": "Lenovo Lecoo Bellator Launches GK101 Magnetic Switch Keyboard",
-    "summary": "Lenovo's Lecoo Bellator brand has introduced a magnetic switch variant of its GK101 tri-mode keyboard priced at 499 yuan. The 99-key keyboard features a 1kHz polling rate, ultra-low latency, and an 8000mAh battery offering up to 360 hours of battery life.",
-    "category": "Other",
-    "search_query_en": "Bellator GK101 magnetic keyboard Lecoo Lenovo",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/223.htm",
-    "western_mentions": 0,
-    "verified_at": "05:21 UTC",
-    "verified_at_iso": "2026-12-31T05:21:22.223725+00:00"
-  },
-  {
-    "title": "Tencent Clarifies WeChat Has No Paid Cloud Storage, Tests iOS iCloud Sync Instead",
-    "summary": "Tencent customer service clarified that WeChat currently offers no official paid cloud storage or server-side backup for chat history. However, the iOS version is undergoing limited beta testing to allow users to sync chat logs directly to their personal iCloud storage.",
-    "category": "Telecom",
-    "search_query_en": "WeChat iOS iCloud backup Tencent",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/222.htm",
-    "western_mentions": 0,
-    "verified_at": "05:21 UTC",
-    "verified_at_iso": "2026-12-31T05:21:22.223725+00:00"
-  },
-  {
-    "title": "Lenovo Launches Wuthering Waves Custom Edition Legion Y7000X Gaming Laptop in China",
-    "summary": "Lenovo has opened pre-orders for a special Wuthering Waves 'Xinyuehu' themed edition of its Legion Y7000X gaming laptop, priced at 14,799 yuan. The limited edition features custom exterior textures, interchangeable keycaps, and an exclusive peripheral gift box alongside Intel Core Ultra 7 and RTX 5060 hardware.",
-    "category": "Entertainment Tech",
-    "search_query_en": "Lenovo Legion Y7000X Wuthering Waves Xinyuehu",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/219.htm",
-    "western_mentions": 0,
-    "verified_at": "05:21 UTC",
-    "verified_at_iso": "2026-12-31T05:21:22.223725+00:00"
-  },
-  {
-    "title": "Ex-DeepSeek Key Veteran Ruan Chong Takes the Helm as DeepRoute.ai Merges Core AI R&D Lines",
-    "summary": "Autonomous driving firm DeepRoute.ai has restructured its R&D organization by merging its Superfluid Lab and vision pre-training lines under former DeepSeek core researcher Ruan Chong. The reorganization aims to unify data, computing power, and model iteration to accelerate end-to-end mass production and deployment.",
+    "title": "SAIC's MG Brand Crosses 1.11 Million Global Sales in 2026, Announces ICE Vehicle Phase-Out in China",
+    "summary": "SAIC announced that its MG brand achieved over 1.11 million in global cumulative sales for 2026. Furthermore, the brand reaffirmed its strategic shift to go all-in on new energy, confirming the halt of internal combustion engine vehicle production in the Chinese mainland starting January 1, 2027.",
     "category": "EVs & Robotics",
-    "search_query_en": "DeepRoute.ai Ruan Chong DeepSeek Superfluid Lab",
+    "search_query_en": "SAIC MG 2026 global sales ICE phase out",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/217.htm",
+    "source_url": "https://www.ithome.com/1/050/655.htm",
     "western_mentions": 0,
-    "verified_at": "05:21 UTC",
-    "verified_at_iso": "2026-12-31T05:21:22.223725+00:00"
+    "verified_at": "13:59 UTC",
+    "verified_at_iso": "2026-12-31T13:59:00.686971+00:00"
+  },
+  {
+    "title": "China Tightens Regulations on Smart Wearables with New Access Licensing",
+    "summary": "China's Ministry of Industry and Information Technology has issued a new directive to strengthen telecom network access management for smart wearables. The regulation mandates telecom licenses, AI agent risk assessments, and strict sales controls starting late 2027.",
+    "category": "Telecom",
+    "search_query_en": "MIIT smart wearables network access license China",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/050/653.htm",
+    "western_mentions": 0,
+    "verified_at": "13:59 UTC",
+    "verified_at_iso": "2026-12-31T13:59:00.686971+00:00"
+  },
+  {
+    "title": "China's AI Hardware Exports Surge, Driven by 100x Jump in High-End Optical Modules",
+    "summary": "Chinese exports of AI computing hardware have become a new growth engine for foreign trade in 2026, with high-end optical modules, integrated circuits, and liquid cooling equipment seeing explosive international demand. Leading manufacturers report that overseas sales of 800G and above optical modules have skyrocketed over 100-fold compared to the previous year.",
+    "category": "Semiconductors",
+    "search_query_en": "China optical modules exports 2026, Huagong Tech 800G optical modules",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/050/652.htm",
+    "western_mentions": 0,
+    "verified_at": "13:59 UTC",
+    "verified_at_iso": "2026-12-31T13:59:00.686971+00:00"
+  },
+  {
+    "title": "Sharge Launches Mini3 Power Bank Compliant with 2027 New National Standard",
+    "summary": "Sharge has introduced its first portable power bank compliant with the upcoming 2027 mandatory Chinese national standard. Priced at 199 yuan, the mini3 lipstick-style power bank features a 4400mAh capacity and supports 22.5W fast charging.",
+    "category": "Other",
+    "search_query_en": "Sharge mini3 power bank 2027 standard",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/050/650.htm",
+    "western_mentions": 0,
+    "verified_at": "13:59 UTC",
+    "verified_at_iso": "2026-12-31T13:59:00.686971+00:00"
+  },
+  {
+    "title": "Yuantong Express Apologizes After Sender Name Mistakenly Changed to 'Urn'",
+    "summary": "Chinese courier company Yuantong Express has apologized in person to a customer whose sender name was maliciously changed to 'Urn' on the shipping label. The company stated that the courier can modify backend and label names, and an investigation into the incident is currently underway.",
+    "category": "Other",
+    "search_query_en": "Yuantong Express urn sender name",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/050/649.htm",
+    "western_mentions": 0,
+    "verified_at": "13:59 UTC",
+    "verified_at_iso": "2026-12-31T13:59:00.686971+00:00"
+  },
+  {
+    "title": "China's C909 and C919 Commercial Aircraft Surpass 50 Million Passenger Milestone",
+    "summary": "China's homegrown C909 and C919 commercial aircraft have cumulatively carried over 50 million passengers, marking a major milestone for the nation's aviation industry. The milestone comes as the C919 expands into international routes and introduces in-flight satellite Wi-Fi capabilities.",
+    "category": "Other",
+    "search_query_en": "COMAC C919 C909 50 million passengers",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/050/648.htm",
+    "western_mentions": 0,
+    "verified_at": "13:59 UTC",
+    "verified_at_iso": "2026-12-31T13:59:00.686971+00:00"
+  },
+  {
+    "title": "QQ HarmonyOS App Rolls Out Version 9.3.3 Beta with New Customization Features",
+    "summary": "Tencent has released the 9.3.3 invitation-only beta update for the QQ HarmonyOS app on Huawei's App Gallery. The new version brings several functional enhancements, including custom phone model displays in QQ Zone and collaborative file transfer modes.",
+    "category": "Telecom",
+    "search_query_en": "QQ HarmonyOS app version 9.3.3 Tencent Huawei",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/050/647.htm",
+    "western_mentions": 0,
+    "verified_at": "13:59 UTC",
+    "verified_at_iso": "2026-12-31T13:59:00.686971+00:00"
   }
 ]
