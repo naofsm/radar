@@ -1,57 +1,35 @@
 [
   {
-    "title": "China Launches Official Digital Military Family ID System",
-    "summary": "China has officially rolled out a nationwide digital ID system for military families, enabling online applications through dedicated mobile apps. Eligible family members can use these electronic credentials to access various state, military, and social preferential benefits.",
+    "title": "Yijing Auto Executive Urges Focus on L2 Safety Amid L3 Standards Debate",
+    "summary": "Yijing Auto General Manager Zeng Qinglin stated that current autonomous driving efforts should focus on improving L2 safety rather than rushing L3 upgrades. He emphasized that whether existing vehicles can be upgraded to L3 must be determined strictly by regulatory standards and official approvals.",
+    "category": "EVs & Robotics",
+    "search_query_en": "Yijing Auto Zeng Qinglin L3 autonomous driving",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/050/843.htm",
+    "western_mentions": 0,
+    "verified_at": "23:19 UTC",
+    "verified_at_iso": "2027-01-01T23:19:39.593115+00:00"
+  },
+  {
+    "title": "Sanmen Nuclear Power Plant Begins Construction on Unit 6 Using Hualong One Tech",
+    "summary": "CNNC has commenced pouring the first concrete for the nuclear island of the Sanmen Nuclear Power Plant Unit 6, marking the full-scale rollout of the plant's Phase III project. The unit utilizes China's domestically developed third-generation Hualong One nuclear technology and is the first nuclear power unit to start construction in China in 2027.",
     "category": "Other",
-    "search_query_en": "China military family ID digital certificate Bayitong",
+    "search_query_en": "Sanmen Nuclear Power Hualong One CNNC",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/050/838.htm",
+    "western_mentions": 0,
+    "verified_at": "23:19 UTC",
+    "verified_at_iso": "2027-01-01T23:19:39.593115+00:00"
+  },
+  {
+    "title": "China Launches Nationwide Digital ID Cards for Military Families",
+    "summary": "China has officially introduced a nationwide digital ID card system for military families, allowing eligible relatives to claim benefits online via domestic apps and smartphones. The electronic credentials, which include dynamic QR codes and require annual re-verification, grant access to various government, military, and societal preferential treatments.",
+    "category": "Other",
+    "search_query_en": "China military family digital ID card Bayitong",
     "source_name": "ITHome",
     "source_url": "https://www.ithome.com/1/050/836.htm",
     "western_mentions": 0,
-    "verified_at": "14:38 UTC",
-    "verified_at_iso": "2027-01-01T14:38:08.824028+00:00"
-  },
-  {
-    "title": "China Enforces New Cross-Border Gambling Prevention Regulations",
-    "summary": "China's new Cross-Border Gambling Prevention Regulations take effect, explicitly banning remote domestic betting, technical support like domain resolution for gambling sites, and the use of virtual currencies for fund transfers. The regulations also introduce stricter exit controls and penalties for travel agencies promoting gambling-related tourism.",
-    "category": "Other",
-    "search_query_en": "Cross-Border Gambling Prevention Regulations China virtual currency domain resolution",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/830.htm",
-    "western_mentions": 0,
-    "verified_at": "14:38 UTC",
-    "verified_at_iso": "2027-01-01T14:38:08.824028+00:00"
-  },
-  {
-    "title": "miHoYo Reveals New Unreal Engine 5 Footage for Fantasy Action Game Nodus Fall",
-    "summary": "miHoYo has released fresh gameplay footage of its upcoming Unreal Engine 5 action game Nodus Fall, showcasing mythical creatures rooted in the Classic of Mountains and Seas. Breaking away from its traditional anime style, the game features co-op boss battles against legendary beasts and introduces a non-gacha progression system.",
-    "category": "Entertainment Tech",
-    "search_query_en": "miHoYo Nodus Fall Unreal Engine 5",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/829.htm",
-    "western_mentions": 0,
-    "verified_at": "14:38 UTC",
-    "verified_at_iso": "2027-01-01T14:38:08.824028+00:00"
-  },
-  {
-    "title": "Man Sentenced for Faking 14 Electronic Device Fires to Extort Online Stores",
-    "summary": "A Chinese man has been sentenced to three years and five months in prison for faking fourteen charging-related spontaneous combustion incidents in small electronics. By threatening online retailers with regulatory complaints, he successfully extorted 46,000 yuan over five years.",
-    "category": "Other",
-    "search_query_en": "China man extorts online stores fake fires",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/824.htm",
-    "western_mentions": 0,
-    "verified_at": "14:38 UTC",
-    "verified_at_iso": "2027-01-01T14:38:08.824028+00:00"
-  },
-  {
-    "title": "China Unicom Integrates Yuanjing Computing Power into Tencent WorkBuddy",
-    "summary": "China Unicom has officially integrated its Yuanjing MaaS platform into Tencent WorkBuddy, offering token packages starting at 10 RMB per month. The integration features custom billing units and optimized support for models like DeepSeek-V4-Flash.",
-    "category": "AI",
-    "search_query_en": "China Unicom Tencent WorkBuddy Yuanjing DeepSeek-V4-Flash",
-    "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/822.htm",
-    "western_mentions": 0,
-    "verified_at": "14:38 UTC",
-    "verified_at_iso": "2027-01-01T14:38:08.824028+00:00"
+    "verified_at": "23:19 UTC",
+    "verified_at_iso": "2027-01-01T23:19:39.593115+00:00"
   }
 ]
