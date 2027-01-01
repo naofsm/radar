@@ -1,24 +1,57 @@
 [
   {
-    "title": "SGMW Achieves Over 1.57 Million Global Sales in 2026 with 56% Overseas Surge",
-    "summary": "的上汽通用五菱 (SGMW) reported a total global sales volume exceeding 1.57 million units for 2026, driven by strong performance in new energy vehicles and a 56% year-over-year increase in overseas exports. Key models like the Hongguang MINIEV and Bingo families continued to dominate their respective segments.",
-    "category": "EVs & Robotics",
-    "search_query_en": "SGMW 2026 sales Wuling overseas",
+    "title": "China Launches Official Digital Military Family ID System",
+    "summary": "China has officially rolled out a nationwide digital ID system for military families, enabling online applications through dedicated mobile apps. Eligible family members can use these electronic credentials to access various state, military, and social preferential benefits.",
+    "category": "Other",
+    "search_query_en": "China military family ID digital certificate Bayitong",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/747.htm",
+    "source_url": "https://www.ithome.com/1/050/836.htm",
     "western_mentions": 0,
-    "verified_at": "05:42 UTC",
-    "verified_at_iso": "2027-01-01T05:42:48.308365+00:00"
+    "verified_at": "14:38 UTC",
+    "verified_at_iso": "2027-01-01T14:38:08.824028+00:00"
   },
   {
-    "title": "Arcfox Delivers Over 230,000 Vehicles in 2026, Surging 60.26%",
-    "summary": "Chinese EV brand Arcfox has announced a full-year delivery of 230,232 vehicles for 2026, representing a year-on-year increase of 60.26%. This robust growth places its delivery speed among the top two mainstream new energy vehicle brands.",
-    "category": "EVs & Robotics",
-    "search_query_en": "Arcfox 2026 deliveries sales growth",
+    "title": "China Enforces New Cross-Border Gambling Prevention Regulations",
+    "summary": "China's new Cross-Border Gambling Prevention Regulations take effect, explicitly banning remote domestic betting, technical support like domain resolution for gambling sites, and the use of virtual currencies for fund transfers. The regulations also introduce stricter exit controls and penalties for travel agencies promoting gambling-related tourism.",
+    "category": "Other",
+    "search_query_en": "Cross-Border Gambling Prevention Regulations China virtual currency domain resolution",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/740.htm",
+    "source_url": "https://www.ithome.com/1/050/830.htm",
     "western_mentions": 0,
-    "verified_at": "05:42 UTC",
-    "verified_at_iso": "2027-01-01T05:42:48.308365+00:00"
+    "verified_at": "14:38 UTC",
+    "verified_at_iso": "2027-01-01T14:38:08.824028+00:00"
+  },
+  {
+    "title": "miHoYo Reveals New Unreal Engine 5 Footage for Fantasy Action Game Nodus Fall",
+    "summary": "miHoYo has released fresh gameplay footage of its upcoming Unreal Engine 5 action game Nodus Fall, showcasing mythical creatures rooted in the Classic of Mountains and Seas. Breaking away from its traditional anime style, the game features co-op boss battles against legendary beasts and introduces a non-gacha progression system.",
+    "category": "Entertainment Tech",
+    "search_query_en": "miHoYo Nodus Fall Unreal Engine 5",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/050/829.htm",
+    "western_mentions": 0,
+    "verified_at": "14:38 UTC",
+    "verified_at_iso": "2027-01-01T14:38:08.824028+00:00"
+  },
+  {
+    "title": "Man Sentenced for Faking 14 Electronic Device Fires to Extort Online Stores",
+    "summary": "A Chinese man has been sentenced to three years and five months in prison for faking fourteen charging-related spontaneous combustion incidents in small electronics. By threatening online retailers with regulatory complaints, he successfully extorted 46,000 yuan over five years.",
+    "category": "Other",
+    "search_query_en": "China man extorts online stores fake fires",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/050/824.htm",
+    "western_mentions": 0,
+    "verified_at": "14:38 UTC",
+    "verified_at_iso": "2027-01-01T14:38:08.824028+00:00"
+  },
+  {
+    "title": "China Unicom Integrates Yuanjing Computing Power into Tencent WorkBuddy",
+    "summary": "China Unicom has officially integrated its Yuanjing MaaS platform into Tencent WorkBuddy, offering token packages starting at 10 RMB per month. The integration features custom billing units and optimized support for models like DeepSeek-V4-Flash.",
+    "category": "AI",
+    "search_query_en": "China Unicom Tencent WorkBuddy Yuanjing DeepSeek-V4-Flash",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/050/822.htm",
+    "western_mentions": 0,
+    "verified_at": "14:38 UTC",
+    "verified_at_iso": "2027-01-01T14:38:08.824028+00:00"
   }
 ]
