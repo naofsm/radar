@@ -1,35 +1,46 @@
 [
   {
-    "title": "Yijing Auto Executive Urges Focus on L2 Safety Amid L3 Standards Debate",
-    "summary": "Yijing Auto General Manager Zeng Qinglin stated that current autonomous driving efforts should focus on improving L2 safety rather than rushing L3 upgrades. He emphasized that whether existing vehicles can be upgraded to L3 must be determined strictly by regulatory standards and official approvals.",
+    "title": "BAIC Group Surpasses 1.17 Million Own-Brand Vehicle Sales in 2026",
+    "summary": "BAIC Group announced that its own-brand vehicle sales exceeded 1.17 million units in 2026, accounting for over 70 percent of total sales. Passenger vehicles grew by 16.4% year-over-year while overseas exports surpassed 301,000 units.",
     "category": "EVs & Robotics",
-    "search_query_en": "Yijing Auto Zeng Qinglin L3 autonomous driving",
+    "search_query_en": "BAIC Group sales 2026 Arcfox",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/843.htm",
+    "source_url": "https://www.ithome.com/1/050/932.htm",
     "western_mentions": 0,
-    "verified_at": "23:19 UTC",
-    "verified_at_iso": "2027-01-01T23:19:39.593115+00:00"
+    "verified_at": "05:08 UTC",
+    "verified_at_iso": "2027-01-02T05:08:56.286055+00:00"
   },
   {
-    "title": "Sanmen Nuclear Power Plant Begins Construction on Unit 6 Using Hualong One Tech",
-    "summary": "CNNC has commenced pouring the first concrete for the nuclear island of the Sanmen Nuclear Power Plant Unit 6, marking the full-scale rollout of the plant's Phase III project. The unit utilizes China's domestically developed third-generation Hualong One nuclear technology and is the first nuclear power unit to start construction in China in 2027.",
-    "category": "Other",
-    "search_query_en": "Sanmen Nuclear Power Hualong One CNNC",
+    "title": "Loongson Unveils 3B6600 CPU, Claiming Advanced Performance from Mature Nodes",
+    "summary": "Loongson has publicly showcased its 3B6600 processor, claiming that its 12-nanometer architecture delivers performance comparable to Intel and AMD's 7nm to 3nm chips. According to company chairman Hu Weiwu, the processor relies heavily on domestically produced manufacturing equipment, marking a milestone for China's fully independent integrated circuit industry.",
+    "category": "Semiconductors",
+    "search_query_en": "Loongson 3B6600 CPU Hu Weiwu",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/838.htm",
+    "source_url": "https://www.ithome.com/1/050/931.htm",
     "western_mentions": 0,
-    "verified_at": "23:19 UTC",
-    "verified_at_iso": "2027-01-01T23:19:39.593115+00:00"
+    "verified_at": "05:08 UTC",
+    "verified_at_iso": "2027-01-02T05:08:56.286055+00:00"
   },
   {
-    "title": "China Launches Nationwide Digital ID Cards for Military Families",
-    "summary": "China has officially introduced a nationwide digital ID card system for military families, allowing eligible relatives to claim benefits online via domestic apps and smartphones. The electronic credentials, which include dynamic QR codes and require annual re-verification, grant access to various government, military, and societal preferential treatments.",
+    "title": "Beijing Capital Airport Switches to Indigenous Travel Departure System",
+    "summary": "TravelSky has successfully transitioned Beijing Capital International Airport's departure control platform from foreign software to an entirely indigenous ASCII system. The four-month project covers 40 airlines and marks a major milestone in securing China's critical aviation infrastructure.",
     "category": "Other",
-    "search_query_en": "China military family digital ID card Bayitong",
+    "search_query_en": "TravelSky Beijing Capital Airport departure system ASCII",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/836.htm",
+    "source_url": "https://www.ithome.com/1/050/929.htm",
     "western_mentions": 0,
-    "verified_at": "23:19 UTC",
-    "verified_at_iso": "2027-01-01T23:19:39.593115+00:00"
+    "verified_at": "05:08 UTC",
+    "verified_at_iso": "2027-01-02T05:08:56.286055+00:00"
+  },
+  {
+    "title": "BOOX Releases Leaf5+ E-Reader in New Twilight Purple Color",
+    "summary": "BOOX has launched its Leaf5+ e-reader in a new Twilight Purple color option priced at 1899 yuan. The device features a 7-inch Carta 1300 monochrome e-paper display, physical page-turn buttons, and a Qualcomm octa-core processor.",
+    "category": "Other",
+    "search_query_en": "BOOX Leaf5+ e-reader Twilight Purple",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/050/887.htm",
+    "western_mentions": 0,
+    "verified_at": "05:08 UTC",
+    "verified_at_iso": "2027-01-02T05:08:56.286055+00:00"
   }
 ]
