@@ -1,46 +1,68 @@
 [
   {
-    "title": "BAIC Group Surpasses 1.17 Million Own-Brand Vehicle Sales in 2026",
-    "summary": "BAIC Group announced that its own-brand vehicle sales exceeded 1.17 million units in 2026, accounting for over 70 percent of total sales. Passenger vehicles grew by 16.4% year-over-year while overseas exports surpassed 301,000 units.",
+    "title": "OPPO Watch 5 Launches New Starry Pink Colorway",
+    "summary": "OPPO has introduced a new 'Starry Pink' color variant for its lightweight OPPO Watch 5 smartwatch, scheduled to go on sale on January 20. The wearable features a 1.85-inch AMOLED display, up to 10 days of battery life, and comprehensive health monitoring capabilities.",
+    "category": "Other",
+    "search_query_en": "OPPO Watch 5 Starry Pink smartwatch",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/050/994.htm",
+    "western_mentions": 0,
+    "verified_at": "13:10 UTC",
+    "verified_at_iso": "2027-01-02T13:10:36.223721+00:00"
+  },
+  {
+    "title": "Xiaomi Launches Mijia Rice Cooker 3C with Fluorine-Free Titanium Ceramic Pot Starting at 199 RMB",
+    "summary": "Xiaomi has opened pre-orders for the Mijia Rice Cooker 3C, featuring a zero-fluorine titanium ceramic inner pot designed to eliminate harmful coating peeling risks. Available in three capacity options ranging from 1.6L to 4L, the appliance starts at 199 RMB.",
+    "category": "Other",
+    "search_query_en": "Xiaomi Mijia Rice Cooker 3C",
+    "source_name": "ITHome",
+    "source_url": "https://www.ithome.com/1/050/993.htm",
+    "western_mentions": 0,
+    "verified_at": "13:10 UTC",
+    "verified_at_iso": "2027-01-02T13:10:36.223721+00:00"
+  },
+  {
+    "title": "NIO CEO William Li Praises BYD and Industry Peers During Northeast Charging Tour",
+    "summary": "NIO founder William Li shared his inspection of charging and swapping facilities in Northeast China, praising BYD's fast-charging stations and ergonomic rail-suspended cables. He also commended infrastructure efforts by Li Auto, Tellus Power, and CATL, emphasizing the industry's collaborative growth.",
     "category": "EVs & Robotics",
-    "search_query_en": "BAIC Group sales 2026 Arcfox",
+    "search_query_en": "William Li NIO BYD flash charging Northeast China",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/932.htm",
+    "source_url": "https://www.ithome.com/1/050/991.htm",
     "western_mentions": 0,
-    "verified_at": "05:08 UTC",
-    "verified_at_iso": "2027-01-02T05:08:56.286055+00:00"
+    "verified_at": "13:10 UTC",
+    "verified_at_iso": "2027-01-02T13:10:36.223721+00:00"
   },
   {
-    "title": "Loongson Unveils 3B6600 CPU, Claiming Advanced Performance from Mature Nodes",
-    "summary": "Loongson has publicly showcased its 3B6600 processor, claiming that its 12-nanometer architecture delivers performance comparable to Intel and AMD's 7nm to 3nm chips. According to company chairman Hu Weiwu, the processor relies heavily on domestically produced manufacturing equipment, marking a milestone for China's fully independent integrated circuit industry.",
-    "category": "Semiconductors",
-    "search_query_en": "Loongson 3B6600 CPU Hu Weiwu",
+    "title": "OPPO Expands 'Inspirational Framing' AI Camera Feature to More Devices",
+    "summary": "OPPO has announced the rollout schedule for its ColorOS 17 'Inspirational Framing' AI photography assistant, which is now supported on the Find X10 series and OnePlus 16. The feature uses AI to analyze scenes and guide users in real-time for better composition before taking a shot.",
+    "category": "AI",
+    "search_query_en": "OPPO Inspirational Framing AI camera ColorOS 17",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/931.htm",
+    "source_url": "https://www.ithome.com/1/050/990.htm",
     "western_mentions": 0,
-    "verified_at": "05:08 UTC",
-    "verified_at_iso": "2027-01-02T05:08:56.286055+00:00"
+    "verified_at": "13:10 UTC",
+    "verified_at_iso": "2027-01-02T13:10:36.223721+00:00"
   },
   {
-    "title": "Beijing Capital Airport Switches to Indigenous Travel Departure System",
-    "summary": "TravelSky has successfully transitioned Beijing Capital International Airport's departure control platform from foreign software to an entirely indigenous ASCII system. The four-month project covers 40 airlines and marks a major milestone in securing China's critical aviation infrastructure.",
+    "title": "China Opens Trademark Registrations for Dynamic Signs, Including Phone Boot Animations",
+    "summary": "China has officially opened trademark registration for dynamic signs on the first day of the newly revised Trademark Law implementation, allowing smartphone boot animations and moving logos to be registered. The China National Intellectual Property Administration received 35 dynamic mark applications on day one, addressing growing needs in the digital economy and smart terminal sectors.",
     "category": "Other",
-    "search_query_en": "TravelSky Beijing Capital Airport departure system ASCII",
+    "search_query_en": "China dynamic mark trademark law boot animation",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/929.htm",
+    "source_url": "https://www.ithome.com/1/050/987.htm",
     "western_mentions": 0,
-    "verified_at": "05:08 UTC",
-    "verified_at_iso": "2027-01-02T05:08:56.286055+00:00"
+    "verified_at": "13:10 UTC",
+    "verified_at_iso": "2027-01-02T13:10:36.223721+00:00"
   },
   {
-    "title": "BOOX Releases Leaf5+ E-Reader in New Twilight Purple Color",
-    "summary": "BOOX has launched its Leaf5+ e-reader in a new Twilight Purple color option priced at 1899 yuan. The device features a 7-inch Carta 1300 monochrome e-paper display, physical page-turn buttons, and a Qualcomm octa-core processor.",
-    "category": "Other",
-    "search_query_en": "BOOX Leaf5+ e-reader Twilight Purple",
+    "title": "Open-Source Tool WCLab Pulled After Forcing WeChat iOS Cloud Backup",
+    "summary": "The open-source iOS tool WCLab has been removed from GitHub after receiving a legal notice from Tencent. The utility allowed users to forcibly unlock hidden WeChat gray-scale features, including unreleased cloud backup capabilities, without jailbreaking.",
+    "category": "Telecom",
+    "search_query_en": "WCLab WeChat iOS cloud backup Tencent",
     "source_name": "ITHome",
-    "source_url": "https://www.ithome.com/1/050/887.htm",
+    "source_url": "https://www.ithome.com/1/050/982.htm",
     "western_mentions": 0,
-    "verified_at": "05:08 UTC",
-    "verified_at_iso": "2027-01-02T05:08:56.286055+00:00"
+    "verified_at": "13:10 UTC",
+    "verified_at_iso": "2027-01-02T13:10:36.223721+00:00"
   }
 ]
